@@ -1,130 +1,180 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Shruti 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;800;900&display=swap');
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { background: #000; color: white; font-family: 'Inter', sans-serif; height: 100%; overflow: hidden; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#0a0a12;color:#fff;font-family:'Inter',sans-serif;overflow:hidden}
+  .bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 20% 20%,#ff0066 0%,transparent 40%),radial-gradient(circle at 80% 80%,#7b2ff7 0%,transparent 40%),#0a0a12}
+  .grain{position:fixed;inset:0;z-index:-1;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-  #particles { position: fixed; inset: 0; z-index: -1; }
-  .aurora { position: fixed; inset: 0; z-index: -1; background: radial-gradient(circle at 50% 50%, rgba(255,0,102,0.4) 0%, transparent 60%); filter: blur(80px); animation: aurora 15s infinite alternate; }
-  @keyframes aurora { 0% { transform: scale(1); } 100% { transform: scale(1.4); } }
+  /* SCREENS */
+  .screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;padding-bottom:110px;overflow-y:auto}
+  .screen.active{display:flex;animation:fade 0.8s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
-  #welcome { position: fixed; inset: 0; backdrop-filter: blur(50px); background: rgba(0,0,0,0.8); display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 1000; padding: 20px; text-align:center; }
-  #welcome h1 { font-size: clamp(2.5rem, 10vw, 4rem); font-weight: 900; background: linear-gradient(135deg,#ff0066,#ff3399,#fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-  #welcome h2 { font-size: clamp(1.2rem, 5vw, 1.8rem); margin: 20px 0; font-weight: 300; }
-  #welcome p { font-size: 1.1rem; opacity: 0.8; margin-bottom: 25px; }
-  #openBtn { padding: 20px 50px; font-size: 1.3rem; border: none; border-radius: 20px; font-weight: 800; background: linear-gradient(135deg,#ff0066,#ff3399); color: white; cursor: pointer; box-shadow: 0 0 30px rgba(255,0,102,0.5); }
+  .card{width:100%;max-width:620px;background:rgba(255,255,255,0.08);backdrop-filter:blur(25px);border:1px solid rgba(255,255,255,0.18);border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.4)}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.1;background:linear-gradient(135deg,#ff0066,#ffb3d1,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,7vw,2.2rem);margin-bottom:12px}
+  p{font-size:clamp(1rem,4vw,1.15rem);line-height:1.75;font-weight:300;color:#f1f1f1}
+  .date-badge{display:inline-block;margin:14px 0;padding:8px 20px;border-radius:100px;background:#ff0066;font-weight:700;letter-spacing:1px;font-size:0.9rem}
+  .quote{margin-top:16px;padding:14px;border-radius:16px;background:rgba(255,255,255,0.08);border-left:3px solid #ff0066;text-align:left;font-size:0.98rem;line-height:1.6}
 
-  .slide { position: fixed; inset: 0; display: none; justify-content: center; align-items: center; flex-direction: column; padding: 20px 20px 160px 20px; opacity: 0; overflow-y: auto; transition: all 1s; }
-  .slide.active { display: flex; opacity: 1; }
+  /* GALLERY */
+  .gallery-img{width:100%;max-width:480px;height:520px;object-fit:cover;border-radius:22px;border:2px solid rgba(255,255,255,0.25);background:#222;box-shadow:0 15px 40px rgba(0,0,0,0.5)}
+  .counter{margin:14px 0 6px;font-size:0.85rem;letter-spacing:2px;opacity:0.7}
+  .progress{width:100%;max-width:480px;height:5px;background:rgba(255,255,255,0.2);border-radius:100px;overflow:hidden;margin:10px 0}
+  .progress-bar{height:100%;background:linear-gradient(90deg,#ff0066,#ff99cc);transition:width 0.5s}
 
-  .content { width: 100%; max-width: 650px; display: flex; flex-direction: column; align-items: center; background: rgba(255,255,255,0.05); backdrop-filter: blur(40px); border: 1px solid rgba(255,255,255,0.2); border-radius: 30px; padding: 25px; }
-
-  .photo { width: 100%; max-width: 450px; height: auto; aspect-ratio: 3/4; border-radius: 20px; object-fit: cover; margin-bottom: 20px; border: 2px solid rgba(255,0,102,0.5); background: #111; }
-
-  h1 { font-size: clamp(2rem, 8vw, 3rem); margin-bottom: 15px; font-weight: 900; background: linear-gradient(135deg,#ff0066,#ff99cc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-align: center; }
-  p { font-size: clamp(1.1rem, 4vw, 1.3rem); line-height: 1.7; text-align: center; font-weight: 300; }
-  .quote { margin-top: 18px; padding: 15px; border-radius: 15px; background: rgba(255,0,102,0.12); border: 1px solid rgba(255,255,255,0.15); font-size: 1.05rem; line-height: 1.6; }
-
-  .nav { position: fixed; bottom: 25px; left: 50%; transform: translateX(-50%); display: flex; gap: 15px; z-index: 999; }
-  .btn { padding: 16px 32px; font-size: 1.1rem; border: none; border-radius: 15px; background: linear-gradient(135deg,#ff0066,#ff3399); color: white; cursor: pointer; font-weight: 800; }
-  #back { display: none; background: rgba(0,0,0,0.7); border: 2px solid #ff0066; }
+  /* BUTTONS */
+  .btn{padding:16px 34px;border:none;border-radius:16px;background:linear-gradient(135deg,#ff0066,#ff3399);color:#fff;font-weight:800;font-size:1.05rem;cursor:pointer;box-shadow:0 10px 30px rgba(255,0,102,0.4)}
+  .btn-outline{background:rgba(255,255,255,0.1);border:1.5px solid #fff;box-shadow:none}
+  .nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:12px;z-index:100}
+  .music-btn{position:fixed;top:18px;right:18px;z-index:200;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,0.4);background:rgba(0,0,0,0.5);font-size:20px;cursor:pointer;color:#fff}
+  .hearts{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+  .heart{position:absolute;animation:float 4s linear forwards;opacity:0.9}
+  @keyframes float{0%{transform:translateY(100vh) scale(0.5);opacity:0}10%{opacity:1}100%{transform:translateY(-100px) scale(1.2);opacity:0}}
 </style>
 </head>
 <body>
-<canvas id="particles"></canvas>
-<div class="aurora"></div>
+<div class="bg"></div><div class="grain"></div>
+<div class="hearts" id="hearts"></div>
 
-<div id="welcome">
-  <h1>Happy Birthday Shruti 🎂</h1>
-  <h2>02 / 12 / 2026</h2>
-  <p>A little surprise made just for you!</p>
-  <button id="openBtn" onclick="startSurprise()">Tap To Open ✨</button>
-</div>
+<!-- BACKGROUND SONG - POORA TIME CHALEGA -->
+<audio id="bgSong" loop preload="auto">
+  <source src="shruti.mp3_1.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵</button>
 
-<!-- Slide 1 -->
-<div class="slide active" id="slide1">
-  <div class="content">
-    <h1>Happy Birthday Shruti! 🎉</h1>
-    <p>Happy Birthday to a wonderful person!<br>May this year bring you lots of happiness, success, and beautiful moments.</p>
-    <div class="quote">✨ "Today is all about you. Smile big, dream big, and celebrate you!"</div>
+<!-- 1. WELCOME + FIRST MESSAGE -->
+<div class="screen active" id="s1">
+  <div class="card">
+    <div style="font-size:3rem">🎂</div>
+    <h1>Happy Birthday<br>Shruti</h1>
+    <div class="date-badge">02 DECEMBER 2026 • SPECIAL DAY</div>
+    <p>A little surprise, made with lots of love and best wishes, just for you.</p>
+    <div class="quote">✨ Today is all about you. Your smile, your dreams, and your happiness. This page is a small celebration of the wonderful person you are.</div>
+    <br>
+    <button class="btn" onclick="startExperience()">Tap To Begin Surprise ✨</button>
+    <p style="font-size:0.8rem;opacity:0.6;margin-top:10px">🔊 Sound on rakhna, song ke saath maza aayega</p>
   </div>
 </div>
 
-<!-- Slide 2 -->
-<div class="slide" id="slide2">
-  <div class="content">
-    <h1>02 December 2026</h1>
-    <p>A special day for a special person.</p>
-    <div class="quote">🌸 "Every birthday is a new chapter. May this chapter be your best one yet."</div>
-    <div class="quote">💫 "May your smile always shine like this, and may all your dreams come true."</div>
+<!-- 2. MESSAGE SCREEN -->
+<div class="screen" id="s2">
+  <div class="card">
+    <h2>A Message For You 💌</h2>
+    <p>Dear Shruti,</p>
+    <p style="margin-top:12px">Happy Birthday! May this year bring you endless happiness, good health, success, and all the beautiful moments you deserve.</p>
+    <div class="quote">🌸 "Every birthday is a new beginning. May this year be your best one yet."</div>
+    <div class="quote">🌟 "You bring joy wherever you go. Keep shining, keep smiling, keep dreaming big."</div>
+    <div class="quote">💫 "May all your dreams turn into beautiful realities this year."</div>
   </div>
 </div>
 
-<!-- Slide 3 -->
-<div class="slide" id="slide3">
-  <div class="content">
-    <h1>Some Wishes For You 💖</h1>
-    <p>Wishing you good health, endless laughter, and all the success you deserve.</p>
-    <div class="quote">🎂 "Count your life by smiles, not tears. Count your age by friends, not years."</div>
-    <div class="quote">🌟 "You make every moment brighter just by being you."</div>
-    <div class="quote">🎁 "Here's to another year of amazing memories!"</div>
+<!-- 3. GALLERY - IMAGES -->
+<div class="screen" id="s3">
+  <div class="card">
+    <h2>Beautiful Memories 📸</h2>
+    <div class="counter" id="imgCounter">1 / 14</div>
+    <img id="mainImg" class="gallery-img" src="shruti%201.jpg" alt="Shruti">
+    <div class="progress"><div class="progress-bar" id="progressBar" style="width:7%"></div></div>
+    <p id="imgCaption" style="font-size:1rem">Every picture tells a beautiful story.</p>
   </div>
 </div>
 
-<!-- Slide 4 -->
-<div class="slide" id="slide4">
-  <div class="content">
-    <h1>Happy Birthday Once Again! 🥳</h1>
-    <p>Hope your day is filled with cake, love, laughter and surprises!</p>
-    <div class="quote">❤️ "Stay happy, stay shining, stay amazing - just like you are."</div>
+<!-- 4. END MESSAGE -->
+<div class="screen" id="s4">
+  <div class="card">
+    <div style="font-size:3.5rem">🎉🎂🎉</div>
+    <h1>Happy Birthday<br>Once Again!</h1>
+    <p style="margin-top:12px">Hope your day is filled with cake, laughter, surprises and lots of love.</p>
+    <div class="quote">🎁 "Here's to another year of amazing memories, new adventures, and big dreams!"</div>
+    <div class="quote">❤️ "Stay happy, stay healthy, stay amazing — just like you always are."</div>
+    <br>
+    <button class="btn" onclick="restart()">Replay Surprise ↺</button>
+    <p style="margin-top:14px;font-size:0.85rem;opacity:0.6">Made with love • 02.12.2026</p>
   </div>
 </div>
 
 <div class="nav">
-  <button class="btn" id="back" onclick="prevSlide()">Back</button>
-  <button class="btn" id="next" onclick="nextSlide()">Next ➜</button>
+  <button class="btn btn-outline" id="backBtn" onclick="prev()" style="display:none">← Back</button>
+  <button class="btn" id="nextBtn" onclick="next()">Next ➜</button>
 </div>
 
 <script>
-let current = 1;
-let total = 4;
-function startSurprise(){
-  document.getElementById('welcome').style.display = 'none';
-  showSlide(1);
+// --- IMAGES LIST - TUMHARE FILES KE NAAM ---
+const images = [
+  {src:"shruti%201.jpg", cap:"A smile that brightens every day."},
+  {src:"shruti2.jpg", cap:"Beautiful in every moment."},
+  {src:"shruti%203.jpg", cap:"Your happiness is contagious."},
+  {src:"shruti%204.jpg", cap:"Grace, charm and pure joy."},
+  {src:"shruti%205.jpg", cap:"Every picture, a new memory."},
+  {src:"shruti%206.jpg", cap:"Simply stunning."},
+  {src:"shruti%207.jpg", cap:"A day to remember."},
+  {src:"shruti%208.jpg", cap:"Shining brighter than ever."},
+  {src:"shruti%209.jpg", cap:"Pure happiness."},
+  {src:"shruti%2010.jpg", cap:"A moment worth cherishing."},
+  {src:"Shruti%2011.jpg", cap:"Elegant and lovely."},
+  {src:"Shruti%2012.jpg", cap:"Full of life and laughter."},
+  {src:"shruti%2013.jpg", cap:"The best is yet to come."},
+  {src:"shruti%201.jpg", cap:"And this is just the beginning."}
+];
+let currentScreen = 1;
+let imgIndex = 0;
+let audio = document.getElementById('bgSong');
+let isPlaying = false;
+
+function startExperience(){
+  audio.play().then(()=>{isPlaying=true; document.getElementById('musicBtn').textContent='⏸️';}).catch(()=>{});
+  goTo(2);
+  startHearts();
 }
-function showSlide(n){
-  for(let i=1;i<=total;i++){
-    document.getElementById('slide'+i).classList.remove('active');
+function toggleMusic(){
+  if(isPlaying){ audio.pause(); isPlaying=false; document.getElementById('musicBtn').textContent='🎵'; }
+  else { audio.play(); isPlaying=true; document.getElementById('musicBtn').textContent='⏸️'; }
+}
+function goTo(n){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('s'+n).classList.add('active');
+  currentScreen = n;
+  document.getElementById('backBtn').style.display = n===1 ? 'none' : 'block';
+  if(n===3){ showImage(0); document.getElementById('nextBtn').textContent='Next Photo ➜'; }
+  else if(n===4){ document.getElementById('nextBtn').textContent='Finish 🎂'; startHearts(); }
+  else { document.getElementById('nextBtn').textContent='Next ➜'; }
+}
+function next(){
+  if(currentScreen===3){
+    if(imgIndex < images.length-1){ imgIndex++; showImage(imgIndex); return; }
+    else { goTo(4); return; }
   }
-  document.getElementById('slide'+n).classList.add('active');
-  document.getElementById('back').style.display = n>1 ? 'block' : 'none';
-  document.getElementById('next').innerText = n===total ? 'Finish 🎂' : 'Next ➜';
+  if(currentScreen===4){ startHearts(); return; }
+  goTo(currentScreen+1);
 }
-function nextSlide(){
-  if(current < total){ current++; showSlide(current); }
-  else { alert('Happy Birthday Shruti! 🎉 Have the best day!'); }
+function prev(){
+  if(currentScreen===3 && imgIndex>0){ imgIndex--; showImage(imgIndex); return; }
+  if(currentScreen>1) goTo(currentScreen-1);
 }
-function prevSlide(){
-  if(current > 1){ current--; showSlide(current); }
+function showImage(i){
+  document.getElementById('mainImg').src = images[i].src;
+  document.getElementById('imgCaption').textContent = images[i].cap;
+  document.getElementById('imgCounter').textContent = (i+1)+' / '+images.length;
+  document.getElementById('progressBar').style.width = ((i+1)/images.length*100)+'%';
 }
-// Simple particles
-const canvas = document.getElementById('particles');
-const ctx = canvas.getContext('2d');
-canvas.width = window.innerWidth; canvas.height = window.innerHeight;
-let parts = [];
-for(let i=0;i<60;i++){ parts.push({x:Math.random()*canvas.width, y:Math.random()*canvas.height, r:Math.random()*3+1, s:Math.random()*1+0.3, c: Math.random()>0.5 ? '#ff0066' : '#ff99cc'}); }
-function draw(){
-  ctx.clearRect(0,0,canvas.width,canvas.height);
-  parts.forEach(p=>{ ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fillStyle=p.c; ctx.fill(); p.y+=p.s; if(p.y>canvas.height) p.y=0; });
-  requestAnimationFrame(draw);
+function restart(){ imgIndex=0; goTo(1); }
+function startHearts(){
+  const box=document.getElementById('hearts');
+  for(let i=0;i<15;i++){
+    setTimeout(()=>{
+      let h=document.createElement('div'); h.className='heart'; h.textContent=['💖','✨','🎈','🌸','🎂'][Math.floor(Math.random()*5)];
+      h.style.left=Math.random()*90+'%'; h.style.fontSize=(Math.random()*20+18)+'px'; box.appendChild(h);
+      setTimeout(()=>h.remove(),4000);
+    }, i*200);
+  }
 }
-draw();
 </script>
 </body>
 </html>
