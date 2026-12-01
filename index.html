@@ -3,177 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Shruti 🎂</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<title>Happy 22nd Birthday Shruti 🎂 | 2004 - 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:#0a0a12;color:#fff;font-family:'Inter',sans-serif;overflow:hidden}
-  .bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 20% 20%,#ff0066 0%,transparent 40%),radial-gradient(circle at 80% 80%,#7b2ff7 0%,transparent 40%),#0a0a12}
-  .grain{position:fixed;inset:0;z-index:-1;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-  /* SCREENS */
-  .screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;padding-bottom:110px;overflow-y:auto}
-  .screen.active{display:flex;animation:fade 0.8s ease}
-  @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-
-  .card{width:100%;max-width:620px;background:rgba(255,255,255,0.08);backdrop-filter:blur(25px);border:1px solid rgba(255,255,255,0.18);border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.4)}
-  h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.1;background:linear-gradient(135deg,#ff0066,#ffb3d1,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-  h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,7vw,2.2rem);margin-bottom:12px}
-  p{font-size:clamp(1rem,4vw,1.15rem);line-height:1.75;font-weight:300;color:#f1f1f1}
-  .date-badge{display:inline-block;margin:14px 0;padding:8px 20px;border-radius:100px;background:#ff0066;font-weight:700;letter-spacing:1px;font-size:0.9rem}
-  .quote{margin-top:16px;padding:14px;border-radius:16px;background:rgba(255,255,255,0.08);border-left:3px solid #ff0066;text-align:left;font-size:0.98rem;line-height:1.6}
-
-  /* GALLERY */
-  .gallery-img{width:100%;max-width:480px;height:520px;object-fit:cover;border-radius:22px;border:2px solid rgba(255,255,255,0.25);background:#222;box-shadow:0 15px 40px rgba(0,0,0,0.5)}
-  .counter{margin:14px 0 6px;font-size:0.85rem;letter-spacing:2px;opacity:0.7}
-  .progress{width:100%;max-width:480px;height:5px;background:rgba(255,255,255,0.2);border-radius:100px;overflow:hidden;margin:10px 0}
-  .progress-bar{height:100%;background:linear-gradient(90deg,#ff0066,#ff99cc);transition:width 0.5s}
-
-  /* BUTTONS */
-  .btn{padding:16px 34px;border:none;border-radius:16px;background:linear-gradient(135deg,#ff0066,#ff3399);color:#fff;font-weight:800;font-size:1.05rem;cursor:pointer;box-shadow:0 10px 30px rgba(255,0,102,0.4)}
-  .btn-outline{background:rgba(255,255,255,0.1);border:1.5px solid #fff;box-shadow:none}
-  .nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:12px;z-index:100}
-  .music-btn{position:fixed;top:18px;right:18px;z-index:200;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,0.4);background:rgba(0,0,0,0.5);font-size:20px;cursor:pointer;color:#fff}
-  .hearts{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
-  .heart{position:absolute;animation:float 4s linear forwards;opacity:0.9}
-  @keyframes float{0%{transform:translateY(100vh) scale(0.5);opacity:0}10%{opacity:1}100%{transform:translateY(-100px) scale(1.2);opacity:0}}
+ *{margin:0;padding:0;box-sizing:border-box}
+ body{background:#09090f;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
+ .bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(600px at 10% 10%, rgba(255,0,102,.38), transparent),radial-gradient(800px at 90% 90%, rgba(123,47,247,.38), transparent),#09090f}
+ #welcome{position:fixed;inset:0;z-index:100;background:rgba(9,9,15,.95);backdrop-filter:blur(20px);display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;padding:24px;transition:.6s}
+ .badge{padding:8px 16px;border:1px solid #ff5da2;border-radius:100px;font-size:12px;letter-spacing:3px;color:#ffb0cd;background:rgba(255,0,102,.12)}
+ #welcome h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,12vw,5.2rem);line-height:.95;margin:18px 0 6px;background:linear-gradient(90deg,#fff,#ff8fc0,#ff0066);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+ .big22{font-size:clamp(4.5rem,18vw,8rem);font-weight:800;line-height:1;background:linear-gradient(90deg,#ffd700,#ff0066,#ff99cc);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+ .years{font-size:15px;letter-spacing:5px;color:#ffd700;margin-top:8px;font-weight:800}
+ #welcome p{opacity:.75;max-width:480px;line-height:1.6;margin:16px 0 24px}
+ #openBtn{padding:18px 34px;border:none;border-radius:100px;background:linear-gradient(90deg,#ff0066,#ff2e7e);color:#fff;font-weight:800;font-size:17px;box-shadow:0 15px 40px rgba(255,0,102,.45);cursor:pointer}
+ .hint{font-size:12px;opacity:.5;margin-top:14px}
+ section{max-width:720px;margin:0 auto;padding:28px 18px 40px}
+ .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:28px 22px;backdrop-filter:blur(18px);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+ h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,8vw,2.8rem);text-align:center;line-height:1.1;margin-bottom:12px}
+ .center{text-align:center}
+ .muted{opacity:.75;line-height:1.75;font-weight:300;text-align:center}
+ .shayari{margin-top:18px;padding:20px;border-radius:18px;background:linear-gradient(135deg,rgba(255,0,102,.18),rgba(123,47,247,.18));border:1px solid rgba(255,255,255,.15);font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.6;text-align:center}
+ .timeline{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0}
+ .tbox{background:#fff;color:#111;padding:12px 16px;border-radius:14px;text-align:center;flex:1}
+ .tbox b{font-size:22px;display:block}
+ .tbox span{font-size:12px;opacity:.6}
+ .arrow{font-size:22px;color:#ffd700}
+ .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+ .ph{position:relative;border-radius:20px;overflow:hidden;background:#1a1a26;aspect-ratio:3/4;border:1px solid rgba(255,255,255,.15)}
+ .ph img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.08) saturate(1.15)}
+ .ph span{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.65);padding:6px 10px;border-radius:100px;font-size:11px;backdrop-filter:blur(8px)}
+ .ph.wide{grid-column:span 2;aspect-ratio:16/10}
+ .final{ text-align:center; padding:30px 18px 90px }
+ .cake{font-size:70px}
+ .btn{padding:16px 28px;border:none;border-radius:100px;background:#fff;color:#111;font-weight:800;cursor:pointer;margin-top:16px}
+ #musicBtn{position:fixed;bottom:18px;right:18px;z-index:90;width:52px;height:52px;border-radius:50%;border:none;background:#ff0066;color:#fff;font-size:20px;box-shadow:0 10px 25px rgba(255,0,102,.5);cursor:pointer;display:none}
+ @media(max-width:480px){ .gallery{grid-template-columns:1fr 1fr;gap:10px} }
 </style>
 </head>
 <body>
-<div class="bg"></div><div class="grain"></div>
-<div class="hearts" id="hearts"></div>
+<div class="bg"></div>
 
-<!-- BACKGROUND SONG - POORA TIME CHALEGA -->
-<audio id="bgSong" loop preload="auto">
+<audio id="bgSong" loop preload="auto" playsinline>
   <source src="shruti.mp3_1.mp3" type="audio/mpeg">
 </audio>
-<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵</button>
+<button id="musicBtn" onclick="toggleSong()">🎵</button>
 
-<!-- 1. WELCOME + FIRST MESSAGE -->
-<div class="screen active" id="s1">
-  <div class="card">
-    <div style="font-size:3rem">🎂</div>
-    <h1>Happy Birthday<br>Shruti</h1>
-    <div class="date-badge">02 DECEMBER 2026 • SPECIAL DAY</div>
-    <p>A little surprise, made with lots of love and best wishes, just for you.</p>
-    <div class="quote">✨ Today is all about you. Your smile, your dreams, and your happiness. This page is a small celebration of the wonderful person you are.</div>
-    <br>
-    <button class="btn" onclick="startExperience()">Tap To Begin Surprise ✨</button>
-    <p style="font-size:0.8rem;opacity:0.6;margin-top:10px">🔊 Sound on rakhna, song ke saath maza aayega</p>
-  </div>
+<div id="welcome">
+  <div class="badge">✨ A SPECIAL SURPRISE FOR YOU ✨</div>
+  <div class="big22">22</div>
+  <h1>Happy Birthday<br>Shruti</h1>
+  <div class="years">2004 &nbsp; ❤️ &nbsp; 2026</div>
+  <p>22 saal ki khubsurat journey.<br>Aaj ka din sirf tumhare naam.</p>
+  <button id="openBtn" onclick="startShow()">🎁 Tap To Open Surprise</button>
+  <div class="hint">🔊 Sound on rakhna - song ke saath dekhna</div>
 </div>
 
-<!-- 2. MESSAGE SCREEN -->
-<div class="screen" id="s2">
+<!-- MESSAGE -->
+<section>
   <div class="card">
-    <h2>A Message For You 💌</h2>
-    <p>Dear Shruti,</p>
-    <p style="margin-top:12px">Happy Birthday! May this year bring you endless happiness, good health, success, and all the beautiful moments you deserve.</p>
-    <div class="quote">🌸 "Every birthday is a new beginning. May this year be your best one yet."</div>
-    <div class="quote">🌟 "You bring joy wherever you go. Keep shining, keep smiling, keep dreaming big."</div>
-    <div class="quote">💫 "May all your dreams turn into beautiful realities this year."</div>
+    <h2>Happy 22nd Birthday! 🎂</h2>
+    <p class="muted">02 December 2026<br>Aaj tum 22 ki ho gayi. Itne saalon me tumne kitni yaadein banayi, kitne logon ke chehre pe smile layi.</p>
+    <div class="timeline">
+      <div class="tbox"><b>2004</b><span>Journey Start</span></div>
+      <div class="arrow">➜</div>
+      <div class="tbox"><b>2026</b><span>22 Years Complete</span></div>
+    </div>
+    <div class="shayari">
+      "Dua hai ye saal tumhara sabse khaas ho,<br>
+      Har khushi tumhare paas ho,<br>
+      Jahan bhi jao tum, roshni tumhare saath ho,<br>
+      Aur har dua me tumhara naam sabse pehle ho."
+    </div>
+    <div class="shayari">
+      "22 saal beet gaye haste-haste,<br>
+      Aage ke saal bhi aise hi guzre muskuraate,<br>
+      Zindagi ki har manzil tumhe mile,<br>
+      Aur har sapna tumhara sach ho jaaye."
+    </div>
   </div>
-</div>
+</section>
 
-<!-- 3. GALLERY - IMAGES -->
-<div class="screen" id="s3">
+<!-- GALLERY - ALL 13 PHOTOS -->
+<section>
   <div class="card">
-    <h2>Beautiful Memories 📸</h2>
-    <div class="counter" id="imgCounter">1 / 14</div>
-    <img id="mainImg" class="gallery-img" src="shruti%201.jpg" alt="Shruti">
-    <div class="progress"><div class="progress-bar" id="progressBar" style="width:7%"></div></div>
-    <p id="imgCaption" style="font-size:1rem">Every picture tells a beautiful story.</p>
+    <h2>13 Beautiful Memories 📸</h2>
+    <p class="muted">Har photo me ek alag kahani hai - 2004 se 2026 tak ki.</p>
+    <div class="gallery">
+      <div class="ph wide"><img src="shruti%201.jpg" loading="eager" alt="Shruti 1"><span>Memory 01 💖</span></div>
+      <div class="ph"><img src="shruti2.jpg" loading="lazy" alt="Shruti 2"><span>Memory 02 ✨</span></div>
+      <div class="ph"><img src="shruti%203.jpg" loading="lazy" alt="Shruti 3"><span>Memory 03 🌸</span></div>
+      <div class="ph"><img src="shruti%204.jpg" loading="lazy" alt="Shruti 4"><span>Memory 04 😍</span></div>
+      <div class="ph"><img src="shruti%205.jpg" loading="lazy" alt="Shruti 5"><span>Memory 05 🎀</span></div>
+      <div class="ph"><img src="shruti%206.jpg" loading="lazy" alt="Shruti 6"><span>Memory 06 💫</span></div>
+      <div class="ph"><img src="shruti%207.jpg" loading="lazy" alt="Shruti 7"><span>Memory 07 🌹</span></div>
+      <div class="ph"><img src="shruti%208.jpg" loading="lazy" alt="Shruti 8"><span>Memory 08 ✨</span></div>
+      <div class="ph"><img src="shruti%209.jpg" loading="lazy" alt="Shruti 9"><span>Memory 09 💖</span></div>
+      <div class="ph"><img src="shruti%2010.jpg" loading="lazy" alt="Shruti 10"><span>Memory 10 🥰</span></div>
+      <div class="ph"><img src="Shruti%2011.jpg" loading="lazy" alt="Shruti 11"><span>Memory 11 🎂</span></div>
+      <div class="ph"><img src="Shruti%2012.jpg" loading="lazy" alt="Shruti 12"><span>Memory 12 🌟</span></div>
+      <div class="ph wide"><img src="shruti%2013.jpg" loading="lazy" alt="Shruti 13"><span>Memory 13 - The Best One ❤️</span></div>
+    </div>
   </div>
-</div>
+</section>
 
-<!-- 4. END MESSAGE -->
-<div class="screen" id="s4">
-  <div class="card">
-    <div style="font-size:3.5rem">🎉🎂🎉</div>
-    <h1>Happy Birthday<br>Once Again!</h1>
-    <p style="margin-top:12px">Hope your day is filled with cake, laughter, surprises and lots of love.</p>
-    <div class="quote">🎁 "Here's to another year of amazing memories, new adventures, and big dreams!"</div>
-    <div class="quote">❤️ "Stay happy, stay healthy, stay amazing — just like you always are."</div>
-    <br>
-    <button class="btn" onclick="restart()">Replay Surprise ↺</button>
-    <p style="margin-top:14px;font-size:0.85rem;opacity:0.6">Made with love • 02.12.2026</p>
+<!-- FINAL -->
+<div class="final">
+  <div class="cake">🎂</div>
+  <h2 style="margin-top:10px">Happy 22nd Birthday Shruti!</h2>
+  <p class="muted" style="max-width:500px;margin:10px auto">2004 se 2026 tak ka safar bahut khubsurat raha.<br>Aage ka safar aur bhi zyada khubsurat ho.</p>
+  <div class="shayari" style="max-width:600px;margin:18px auto">
+    "22nd Birthday Mubarak Ho Tumhe,<br>
+    Khushiyon se bhara ho har saal tumhara,<br>
+    Tum muskurati raho hamesha aise hi,<br>
+    Yehi dua hai dil se humara."
   </div>
-</div>
-
-<div class="nav">
-  <button class="btn btn-outline" id="backBtn" onclick="prev()" style="display:none">← Back</button>
-  <button class="btn" id="nextBtn" onclick="next()">Next ➜</button>
+  <p style="font-size:28px;margin-top:18px">🎉 22 🎉 &nbsp; | &nbsp; 2004 - 2026 &nbsp; | &nbsp; 🎉</p>
+  <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↺ Phir Se Dekho</button>
 </div>
 
 <script>
-// --- IMAGES LIST - TUMHARE FILES KE NAAM ---
-const images = [
-  {src:"shruti%201.jpg", cap:"A smile that brightens every day."},
-  {src:"shruti2.jpg", cap:"Beautiful in every moment."},
-  {src:"shruti%203.jpg", cap:"Your happiness is contagious."},
-  {src:"shruti%204.jpg", cap:"Grace, charm and pure joy."},
-  {src:"shruti%205.jpg", cap:"Every picture, a new memory."},
-  {src:"shruti%206.jpg", cap:"Simply stunning."},
-  {src:"shruti%207.jpg", cap:"A day to remember."},
-  {src:"shruti%208.jpg", cap:"Shining brighter than ever."},
-  {src:"shruti%209.jpg", cap:"Pure happiness."},
-  {src:"shruti%2010.jpg", cap:"A moment worth cherishing."},
-  {src:"Shruti%2011.jpg", cap:"Elegant and lovely."},
-  {src:"Shruti%2012.jpg", cap:"Full of life and laughter."},
-  {src:"shruti%2013.jpg", cap:"The best is yet to come."},
-  {src:"shruti%201.jpg", cap:"And this is just the beginning."}
-];
-let currentScreen = 1;
-let imgIndex = 0;
-let audio = document.getElementById('bgSong');
-let isPlaying = false;
-
-function startExperience(){
-  audio.play().then(()=>{isPlaying=true; document.getElementById('musicBtn').textContent='⏸️';}).catch(()=>{});
-  goTo(2);
-  startHearts();
+let song = document.getElementById('bgSong');
+let playing = false;
+function startShow(){
+  document.getElementById('welcome').style.opacity='0';
+  setTimeout(()=>{ document.getElementById('welcome').style.display='none'; },500);
+  document.body.style.overflow='auto';
+  // Auto Play Song
+  song.volume = 0.9;
+  song.play().then(()=>{ playing=true; document.getElementById('musicBtn').style.display='block'; }).catch(()=>{ document.getElementById('musicBtn').style.display='block'; });
+  window.scrollTo({top:0,behavior:'smooth'});
 }
-function toggleMusic(){
-  if(isPlaying){ audio.pause(); isPlaying=false; document.getElementById('musicBtn').textContent='🎵'; }
-  else { audio.play(); isPlaying=true; document.getElementById('musicBtn').textContent='⏸️'; }
-}
-function goTo(n){
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  document.getElementById('s'+n).classList.add('active');
-  currentScreen = n;
-  document.getElementById('backBtn').style.display = n===1 ? 'none' : 'block';
-  if(n===3){ showImage(0); document.getElementById('nextBtn').textContent='Next Photo ➜'; }
-  else if(n===4){ document.getElementById('nextBtn').textContent='Finish 🎂'; startHearts(); }
-  else { document.getElementById('nextBtn').textContent='Next ➜'; }
-}
-function next(){
-  if(currentScreen===3){
-    if(imgIndex < images.length-1){ imgIndex++; showImage(imgIndex); return; }
-    else { goTo(4); return; }
-  }
-  if(currentScreen===4){ startHearts(); return; }
-  goTo(currentScreen+1);
-}
-function prev(){
-  if(currentScreen===3 && imgIndex>0){ imgIndex--; showImage(imgIndex); return; }
-  if(currentScreen>1) goTo(currentScreen-1);
-}
-function showImage(i){
-  document.getElementById('mainImg').src = images[i].src;
-  document.getElementById('imgCaption').textContent = images[i].cap;
-  document.getElementById('imgCounter').textContent = (i+1)+' / '+images.length;
-  document.getElementById('progressBar').style.width = ((i+1)/images.length*100)+'%';
-}
-function restart(){ imgIndex=0; goTo(1); }
-function startHearts(){
-  const box=document.getElementById('hearts');
-  for(let i=0;i<15;i++){
-    setTimeout(()=>{
-      let h=document.createElement('div'); h.className='heart'; h.textContent=['💖','✨','🎈','🌸','🎂'][Math.floor(Math.random()*5)];
-      h.style.left=Math.random()*90+'%'; h.style.fontSize=(Math.random()*20+18)+'px'; box.appendChild(h);
-      setTimeout(()=>h.remove(),4000);
-    }, i*200);
-  }
+function toggleSong(){
+  if(playing){ song.pause(); playing=false; document.getElementById('musicBtn').innerText='🔇'; }
+  else { song.play(); playing=true; document.getElementById('musicBtn').innerText='🎵'; }
 }
 </script>
 </body>
