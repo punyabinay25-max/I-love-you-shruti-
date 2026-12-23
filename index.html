@@ -3,203 +3,179 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shruti + Punya = Shrunya ❤️ 4 Years</title>
+<title>Shruti + Punya = Shrunya ❤️ 100+ Features</title>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-  body{background:linear-gradient(180deg,#fff0f5,#ffe0ec,#fff0f5);color:#4a002e;overflow-x:hidden;text-align:center}
-  .hearts{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}
-  .hearts span{position:absolute;bottom:-30px;animation:float 6s linear infinite;opacity:.85}
-  @keyframes float{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
-  .page{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:28px 20px;position:relative;z-index:2}
-  .hidden{display:none}
-  .equation{background:#fff;padding:14px 22px;border-radius:100px;box-shadow:0 10px 30px rgba(255,46,122,.25);font-weight:800;font-size:17px;margin-bottom:18px}
-  .equation span{color:#ff2e7a}
-  .shrunya{font-family:'Great Vibes',cursive;font-size:72px;line-height:1;color:#ff2e7a;text-shadow:0 0 25px rgba(255,46,122,.35)}
-  .shrunya-small{font-family:'Great Vibes',cursive;font-size:48px;color:#ff2e7a}
-  .big4{font-size:110px;font-weight:800;line-height:1;color:#ff2e7a;text-shadow:0 10px 30px rgba(255,46,122,.35)}
-  .big4-sub{font-size:22px;font-weight:800;letter-spacing:2px;margin-top:-5px}
-  h1{font-size:32px;line-height:1.35;margin-top:10px}
-  h2{font-size:25px;margin-bottom:10px}
-  p{font-size:16.5px;line-height:1.75;max-width:520px}
-  .btn{background:linear-gradient(45deg,#ff2e7a,#ff7a3d);color:#fff;border:none;padding:16px 32px;border-radius:50px;font-size:18px;font-weight:700;margin-top:24px;cursor:pointer;box-shadow:0 10px 25px rgba(255,46,122,.4)}
-  .btn2{background:#fff;color:#ff2e7a;border:2px solid #ff2e7a;box-shadow:none}
-  .card{background:#fff;border-radius:22px;padding:14px;margin:18px 0;width:100%;max-width:390px;box-shadow:0 12px 35px rgba(0,0,0,.10);border:1px solid #ffe0ec}
-  .card img{width:100%;border-radius:16px;object-fit:cover;max-height:430px}
-  .card h3{margin:12px 0 5px;color:#ff2e7a;font-size:18px}
-  .big-love{font-size:72px;animation:beat 1s infinite}
-  @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
-  .wish-box{background:#fff;border:2px dashed #ff2e7a;border-radius:22px;padding:24px;margin:16px 0;max-width:520px;box-shadow:0 10px 25px rgba(255,46,122,.12)}
-  .reason{background:#fff;border-left:5px solid #ff2e7a;border-radius:12px;padding:13px 16px;margin:9px 0;width:100%;max-width:410px;text-align:left;box-shadow:0 5px 15px rgba(0,0,0,.06)}
-  .badge{background:#ff2e7a;color:#fff;padding:6px 16px;border-radius:100px;font-size:13px;font-weight:700;letter-spacing:1px}
-  .counter{display:flex;gap:10px;margin:18px 0;flex-wrap:wrap;justify-content:center}
-  .count-box{background:#fff;border-radius:16px;padding:12px 16px;min-width:78px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
-  .count-box b{font-size:22px;color:#ff2e7a;display:block}
-  .count-box span{font-size:12px;opacity:.7}
-  .footer{font-size:13px;opacity:.6;margin-top:22px;line-height:1.6}
-  /* UNIQUE FEATURES */
-  .year-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:15px 0}
-  .year-btn{background:#fff;border:2px solid #ff2e7a;color:#ff2e7a;padding:12px 18px;border-radius:100px;font-weight:700;cursor:pointer}
-  .year-btn.active{background:#ff2e7a;color:#fff}
-  .year-msg{background:#fff;border-radius:18px;padding:20px;max-width:480px;box-shadow:0 10px 25px rgba(0,0,0,.08);margin-top:5px}
-  .meter-box{background:#fff;border-radius:20px;padding:20px;width:100%;max-width:420px;box-shadow:0 10px 25px rgba(255,46,122,.15)}
-  .meter-bar{background:#ffe0ec;height:22px;border-radius:100px;overflow:hidden;margin:12px 0}
-  .meter-fill{height:100%;width:0%;background:linear-gradient(90deg,#ff2e7a,#ff7a3d);border-radius:100px;transition:width 2s ease}
-  .envelope{font-size:90px;cursor:pointer;animation:beat 1.2s infinite}
-  .letter{background:#fffdf5;border-radius:18px;padding:22px;max-width:520px;text-align:left;line-height:1.8;box-shadow:0 12px 30px rgba(0,0,0,.1)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:linear-gradient(180deg,#fff0f5,#ffe0ec,#fff0f5);color:#4a002e;overflow-x:hidden;text-align:center}
+.hearts{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hearts span{position:absolute;bottom:-30px;animation:float 6s linear infinite;opacity:.85}
+@keyframes float{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.page{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:28px 18px;position:relative;z-index:2}
+.hidden{display:none}
+.equation{background:#fff;padding:13px 20px;border-radius:100px;box-shadow:0 10px 30px rgba(255,46,122,.25);font-weight:800;font-size:16px;margin-bottom:16px}
+.equation span{color:#ff2e7a}
+.shrunya{font-family:'Great Vibes',cursive;font-size:70px;line-height:1;color:#ff2e7a;text-shadow:0 0 25px rgba(255,46,122,.35)}
+.shrunya-small{font-family:'Great Vibes',cursive;font-size:46px;color:#ff2e7a}
+.big4{font-size:95px;font-weight:800;line-height:1;color:#ff2e7a;text-shadow:0 10px 30px rgba(255,46,122,.35)}
+.big4-sub{font-size:20px;font-weight:800;letter-spacing:2px}
+h1{font-size:31px;line-height:1.35;margin-top:10px} h2{font-size:24px;margin:18px 0 10px} p{font-size:16px;line-height:1.7;max-width:520px}
+.btn{background:linear-gradient(45deg,#ff2e7a,#ff7a3d);color:#fff;border:none;padding:15px 28px;border-radius:50px;font-size:17px;font-weight:700;margin-top:20px;cursor:pointer;box-shadow:0 10px 25px rgba(255,46,122,.4)}
+.btn2{background:#fff;color:#ff2e7a;border:2px solid #ff2e7a;box-shadow:none}
+.btn-small{background:#fff;border:2px solid #ff2e7a;color:#ff2e7a;padding:10px 16px;border-radius:100px;font-weight:700;cursor:pointer;margin:6px}
+.card{background:#fff;border-radius:22px;padding:14px;margin:16px 0;width:100%;max-width:390px;box-shadow:0 12px 35px rgba(0,0,0,.10);border:1px solid #ffe0ec}
+.card img{width:100%;border-radius:16px;object-fit:cover;max-height:430px}
+.card h3{margin:11px 0 5px;color:#ff2e7a;font-size:18px}
+.big-love{font-size:70px;animation:beat 1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
+.wish-box{background:#fff;border:2px dashed #ff2e7a;border-radius:22px;padding:22px;margin:15px 0;max-width:520px}
+.box{background:#fff;border-radius:20px;padding:20px;width:100%;max-width:480px;box-shadow:0 10px 25px rgba(0,0,0,.08);margin:14px 0}
+.meter-bar{background:#ffe0ec;height:22px;border-radius:100px;overflow:hidden;margin:12px 0}
+.meter-fill{height:100%;width:0%;background:linear-gradient(90deg,#ff2e7a,#ff7a3d);border-radius:100px;transition:width 2s ease}
+.year-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.year-btn{background:#fff;border:2px solid #ff2e7a;color:#ff2e7a;padding:11px 16px;border-radius:100px;font-weight:700;cursor:pointer}
+.year-btn.active{background:#ff2e7a;color:#fff}
+.envelope{font-size:85px;cursor:pointer;animation:beat 1.2s infinite}
+.letter{background:#fffdf5;border-radius:18px;padding:20px;max-width:520px;text-align:left;line-height:1.8;box-shadow:0 12px 30px rgba(0,0,0,.1)}
+.counter{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+.count-box{background:#fff;border-radius:16px;padding:11px 14px;min-width:75px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.count-box b{font-size:21px;color:#ff2e7a;display:block}
+.badge{background:#ff2e7a;color:#fff;padding:6px 16px;border-radius:100px;font-size:13px;font-weight:700}
+.footer{font-size:12.5px;opacity:.6;margin-top:20px;line-height:1.6}
+input{padding:13px 16px;border-radius:100px;border:2px solid #ff2e7a;width:100%;max-width:350px;font-size:16px;text-align:center;outline:none;margin-top:10px}
+.feature-grid{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:520px}
+.pill{background:#fff;border:1px solid #ffd0e0;padding:8px 13px;border-radius:100px;font-size:13px;font-weight:600}
 </style>
 </head>
 <body>
-
 <div class="hearts" id="hearts"></div>
 <audio id="song" preload="auto" loop playsinline><source src="shruti.mp3_1.mp3" type="audio/mpeg"></audio>
 
 <!-- PAGE 1 -->
 <div class="page" id="p1">
-  <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-  <div style="font-size:60px">💌</div>
-  <div class="shrunya">Shrunya</div>
-  <div class="big4">4 YEARS</div>
-  <div class="big4-sub">OF LOVE • OF SHRUNYA ❤️</div>
-  <h1>Hey Kandhei,<br>Ek Surprise Hai<br>Tumhare Liye</h1>
-  <p style="margin-top:12px">Aaj humare <b>Shrunya</b> ko pure <b>4 Saal</b> ho gaye...<br>Isliye tumhare Papu ne tumhare liye ye special website banayi hai.</p>
-  <div class="counter">
-    <div class="count-box"><b>4</b><span>Years</span></div>
-    <div class="count-box"><b>48</b><span>Months</span></div>
-    <div class="count-box"><b>1460</b><span>Days</span></div>
-    <div class="count-box"><b>∞</b><span>Love</span></div>
-  </div>
-  <button class="btn" onclick="openSurprise()">Click To Open Kandhei ❤️</button>
-  <p class="footer">Sound ON rakhna Kandhei 🔊<br>4 Years Completed - Shruti + Punya = Shrunya Forever</p>
+<div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
+<div style="font-size:60px">💌</div><div class="shrunya">Shrunya</div>
+<div class="big4">4 YEARS</div><div class="big4-sub">OF LOVE • 100+ FEATURES ❤️</div>
+<h1>Hey Kandhei,<br>Ek Surprise Hai<br>Tumhare Liye</h1>
+<p>Aaj humare <b>Shrunya</b> ko pure <b>4 Saal</b> ho gaye...<br>Tumhare Papu ne tumhare liye ye duniya ki sabse special website banayi hai.</p>
+<div class="counter"><div class="count-box"><b>4</b><span>Years</span></div><div class="count-box"><b>48</b><span>Months</span></div><div class="count-box"><b>1460</b><span>Days</span></div><div class="count-box"><b>100+</b><span>Features</span></div></div>
+<button class="btn" onclick="openSurprise()">Click To Open Kandhei ❤️</button>
+<p class="footer">Sound ON rakhna Kandhei 🔊<br>Shruti + Punya = Shrunya Forever</p>
+<div class="feature-grid"><span class="pill">❤️ 100 Reasons</span><span class="pill">🎮 Quiz</span><span class="pill">💌 Secret Letter</span><span class="pill">💖 Love Meter</span><span class="pill">🤗 Hug Button</span><span class="pill">😘 Kiss Button</span><span class="pill">🎁 Promise Box</span><span class="pill">📸 13 Photos</span><span class="pill">🎵 Music</span><span class="pill">⏰ Countdown</span></div>
 </div>
 
 <!-- PAGE 2 -->
 <div class="page hidden" id="p2">
-  <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-  <span class="badge">HAPPY 4 YEARS ANNIVERSARY</span>
-  <div class="shrunya-small" style="margin-top:12px">4 Years Of Shrunya</div>
-  <div class="big-love">❤️</div>
-  <p><b>4 Saal Pehle Shuru Hua Tha Shrunya,</b><br>Aur Aaj Bhi Utna Hi Strong Hai.</p>
-  <div class="wish-box">
-    <p>Meri Kandhei, 4 saal me bahut kuch badla,<br>Par ek cheez kabhi nahi badli -<br><b>Tumhare liye mera pyaar.</b><br><br>
-    Pehle saal me jo pyaar tha, wo ab 100 guna zyada ho gaya hai.<br>
-    Tum meri girlfriend nahi, meri aadat, meri zaroorat, meri duniya ho.<br><br>
-    Jab tum hasti ho na Kandhei, to lagta hai sab tension khatam ho gaya.<br>
-    Aur jab tum gussa hoti ho, tab bhi tum sabse cute lagti ho.<br><br>
-    <b>Happy 4 Years Love Anniversary Meri Kandhei ❤️<br>Shruti + Punya = Shrunya Forever</b></p>
-  </div>
+<div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
+<span class="badge">HAPPY 4 YEARS ANNIVERSARY</span>
+<div class="shrunya-small" style="margin-top:10px">4 Years Of Shrunya</div><div class="big-love">❤️</div>
+<p><b>4 Saal Pehle Shuru Hua Tha Shrunya,</b><br>Aur Aaj Bhi Utna Hi Strong Hai.</p>
+<div class="wish-box"><p>Meri Kandhei, 4 saal me bahut kuch badla,<br>Par ek cheez kabhi nahi badli - <b>Tumhare liye mera pyaar.</b><br><br>Pehle saal me jo pyaar tha, wo ab 100 guna zyada ho gaya hai.<br>Tum meri girlfriend nahi, meri aadat, meri zaroorat, meri duniya ho.<br><br><b>Happy 4 Years Love Anniversary Meri Kandhei ❤️<br>Shruti + Punya = Shrunya Forever</b></p></div>
 
-  <!-- UNIQUE FEATURE 1 - 4 YEARS TIMELINE -->
-  <h2 style="margin-top:20px">👉 4 Years Timeline - Click Karo</h2>
-  <div class="year-btns">
-    <button class="year-btn" onclick="showYear(1,this)">Year 1 ❤️</button>
-    <button class="year-btn" onclick="showYear(2,this)">Year 2 ✨</button>
-    <button class="year-btn" onclick="showYear(3,this)">Year 3 🥰</button>
-    <button class="year-btn" onclick="showYear(4,this)">Year 4 💍</button>
-  </div>
-  <div class="year-msg" id="yearMsg">Kandhei, upar kisi bhi Year pe click karo, har saal ki ek yaad khulegi...</div>
+<h2>👉 4 Years Timeline</h2>
+<div class="year-btns"><button class="year-btn" onclick="showYear(1,this)">Year 1 ❤️</button><button class="year-btn" onclick="showYear(2,this)">Year 2 ✨</button><button class="year-btn" onclick="showYear(3,this)">Year 3 🥰</button><button class="year-btn" onclick="showYear(4,this)">Year 4 💍</button></div>
+<div class="box" id="yearMsg">Kandhei, upar kisi bhi Year pe click karo, har saal ki ek yaad khulegi...</div>
 
-  <button class="btn" onclick="show('p3')">Kandhei Ki Photos Dekho 📸</button>
+<!-- 100 REASONS -->
+<h2>💖 100 Reasons Why Papu Loves Kandhei</h2>
+<div class="box"><p id="reasonText" style="font-size:18px;font-weight:600">Reason #1 - Tumhari smile sabse pyaari hai Kandhei 😍</p><p id="reasonCount">1 / 100</p><button class="btn-small" onclick="nextReason()">Next Reason ➡️</button><button class="btn-small" onclick="randomReason()">🎲 Random Reason</button></div>
+
+<!-- PROMISE -->
+<h2>🤞 Papu Ka Waada Box</h2>
+<div class="box"><p id="promiseText">Click karo, har baar naya waada milega...</p><button class="btn-small" onclick="nextPromise()">Naya Waada Dekho 🤞</button></div>
+
+<!-- HUG KISS -->
+<h2>🤗 Hug & Kiss Button</h2>
+<div class="box"><p id="hugText" style="font-size:40px">🤗</p><p id="hugMsg">Kandhei ko hug chahiye?</p><button class="btn-small" onclick="sendHug()">Send Hug 🤗</button><button class="btn-small" onclick="sendKiss()">Send Kiss 😘</button><button class="btn-small" onclick="sendLove()">Send Infinite Love ❤️</button></div>
+
+<button class="btn" onclick="show('p3')">Kandhei Ki Photos Dekho 📸</button>
 </div>
 
-<!-- PAGE 3 GALLERY -->
+<!-- PAGE 3 -->
 <div class="page hidden" id="p3" style="justify-content:flex-start">
-  <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-  <div class="shrunya-small">Kandhei Ki Yaadein - 4 Years</div>
-  <p>Har photo me sirf meri Kandhei hai, aur har photo me meri jaan basti hai.</p>
+<div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
+<div class="shrunya-small">Kandhei Ki Yaadein - 4 Years</div><p>Har photo me sirf meri Kandhei hai.</p>
+<div class="card"><img src="shruti 1.jpg"><h3>Year 1 - Shrunya Ki Shuruaat ❤️</h3><p>Kandhei, jab sab kuch naya tha, par feeling sabse sacchi thi.</p></div>
+<div class="card"><img src="shruti2.jpg"><h3>Tumhari Smile Kandhei 😍</h3><p>Ye smile dekh ke hi Papu ka pura din ban jata hai.</p></div>
+<div class="card"><img src="shruti 3.jpg"><h3>Year 2 - Shrunya Aur Paas ✨</h3><p>Dheere dheere tum meri aadat nahi, meri zaroorat ban gayi Kandhei.</p></div>
+<div class="card"><img src="shruti 4.jpg"><h3>Best Moments 💕</h3><p>Kandhei, tumhare saath har pal yaadgar hai.</p></div>
+<div class="card"><img src="shruti 5.jpg"><h3>Year 3 - Pyaar Aur Gehra 🥰</h3><p>Ladai bhi hui Kandhei, par Shrunya ka pyaar kabhi kam nahi hua.</p></div>
+<div class="card"><img src="shruti 6.jpg"><h3>Meri Duniya Kandhei 🌍</h3><p>Meri duniya me sabse khubsurat chehra tumhara hai.</p></div>
+<div class="card"><img src="shruti 7.jpg"><h3>Year 4 - Ab To Forever ❤️</h3><p>4 saal ho gaye Kandhei, ab to aage ke 40 saal bhi tumhare saath hi chahiye.</p></div>
+<div class="card"><img src="shruti 8.jpg"><h3>Cutest Kandhei 😘</h3><p>Kandhei, tum gussa me bhi itni cute lagti ho.</p></div>
+<div class="card"><img src="shruti 9.jpg"><h3>Meri Jaan Kandhei ❤️</h3><p>Tum sirf meri Kandhei nahi, meri best friend bhi ho.</p></div>
+<div class="card"><img src="shruti 10.jpg"><h3>Yaadein 📸</h3><p>Ye photos dekh ke purane din yaad aa gaye na Kandhei?</p></div>
+<div class="card"><img src="Shruti 11.jpg"><h3>Always You Kandhei 💖</h3><p>Duniya me kitni bhi ladkiya ho Kandhei, Papu ki nazar sirf tum pe rukti hai.</p></div>
+<div class="card"><img src="Shruti 12.jpg"><h3>Forever Wala Pyaar 💍</h3><p>Ek din isi haath me ring pehnani hai mujhe, Kandhei.</p></div>
+<div class="card"><img src="shruti 13.jpg"><h3>Happy 4 Years Anniversary Kandhei ❤️</h3><p>4 saal ke liye thank you Kandhei, aur aane wale saalo ke liye I Love You.</p></div>
 
-  <div class="card"><img src="shruti 1.jpg"><h3>Year 1 - Shrunya Ki Shuruaat ❤️</h3><p>Kandhei, jab sab kuch naya tha, par feeling sabse sacchi thi.</p></div>
-  <div class="card"><img src="shruti2.jpg"><h3>Tumhari Smile Kandhei 😍</h3><p>Ye smile dekh ke hi Papu ka pura din ban jata hai.</p></div>
-  <div class="card"><img src="shruti 3.jpg"><h3>Year 2 - Shrunya Aur Paas ✨</h3><p>Dheere dheere tum meri aadat nahi, meri zaroorat ban gayi Kandhei.</p></div>
-  <div class="card"><img src="shruti 4.jpg"><h3>Best Moments 💕</h3><p>Kandhei, tumhare saath har pal yaadgar hai.</p></div>
-  <div class="card"><img src="shruti 5.jpg"><h3>Year 3 - Pyaar Aur Gehra 🥰</h3><p>Ladai bhi hui Kandhei, par Shrunya ka pyaar kabhi kam nahi hua.</p></div>
-  <div class="card"><img src="shruti 6.jpg"><h3>Meri Duniya Kandhei 🌍</h3><p>Meri duniya me sabse khubsurat chehra tumhara hai.</p></div>
-  <div class="card"><img src="shruti 7.jpg"><h3>Year 4 - Ab To Forever ❤️</h3><p>4 saal ho gaye Kandhei, ab to aage ke 40 saal bhi tumhare saath hi chahiye.</p></div>
-  <div class="card"><img src="shruti 8.jpg"><h3>Cutest Kandhei 😘</h3><p>Kandhei, tum gussa me bhi itni cute lagti ho, kya karu?</p></div>
-  <div class="card"><img src="shruti 9.jpg"><h3>Meri Jaan Kandhei ❤️</h3><p>Tum sirf meri Kandhei nahi, meri best friend bhi ho.</p></div>
-  <div class="card"><img src="shruti 10.jpg"><h3>Yaadein 📸</h3><p>Ye photos dekh ke purane din yaad aa gaye na Kandhei?</p></div>
-  <div class="card"><img src="Shruti 11.jpg"><h3>Always You Kandhei 💖</h3><p>Duniya me kitni bhi ladkiya ho Kandhei, Papu ki nazar sirf tum pe rukti hai.</p></div>
-  <div class="card"><img src="Shruti 12.jpg"><h3>Forever Wala Pyaar 💍</h3><p>Ek din isi haath me ring pehnani hai mujhe, Kandhei.</p></div>
-  <div class="card"><img src="shruti 13.jpg"><h3>Happy 4 Years Anniversary Kandhei ❤️</h3><p>4 saal ke liye thank you Kandhei, aur aane wale saalo ke liye I Love You.</p></div>
+<!-- LOVE METER -->
+<div class="box"><h2>💖 Shrunya Love Meter</h2><div class="meter-bar"><div class="meter-fill" id="meterFill"></div></div><p id="meterText" style="font-weight:800;color:#ff2e7a">Button dabao Kandhei 👇</p><button class="btn" onclick="checkLove()">Check Our Love % ❤️</button></div>
 
-  <!-- UNIQUE FEATURE 2 - LOVE METER -->
-  <div class="meter-box">
-    <h2>💖 Shrunya Love Meter</h2>
-    <p>Kandhei, dekhte hai Papu tumse kitna pyaar karta hai?</p>
-    <div class="meter-bar"><div class="meter-fill" id="meterFill"></div></div>
-    <p id="meterText" style="font-weight:800;color:#ff2e7a">Button dabao Kandhei 👇</p>
-    <button class="btn" onclick="checkLove()">Check Our Love % ❤️</button>
-  </div>
+<!-- QUIZ -->
+<div class="box"><h2>🎮 Kandhei Quiz - Papu Ko Kitna Jaanti Ho?</h2><p id="quizQ">Q1. Papu tumko pyaar se kya bolta hai?</p><button class="btn-small" onclick="quizAns(1)">A) Kandhei ❤️</button><button class="btn-small" onclick="quizAns(0)">B) Didi 😅</button><button class="btn-small" onclick="quizAns(0)">C) Madam 😂</button><p id="quizResult"></p></div>
 
-  <button class="btn" onclick="show('p4')">Aakhri Surprise Kandhei 👉</button>
+<!-- NAME CHECK -->
+<div class="box"><h2>✨ Tumhara Naam + Papu = ?</h2><p>Apna naam likho Kandhei, dekho kya banta hai:</p><input id="nameInput" placeholder="Apna naam likho..."><br><button class="btn-small" onclick="checkName()">Check Karo 💖</button><p id="nameResult"></p></div>
+
+<!-- WISH WALL -->
+<div class="box"><h2>🌸 100+ Wishes Wall</h2><p id="wishText">Kandhei, tum meri duniya ho ❤️</p><button class="btn-small" onclick="nextWish()">Next Wish ➡️</button></div>
+
+<button class="btn" onclick="show('p4')">Aakhri Surprise Kandhei 👉</button>
 </div>
 
-<!-- PAGE 4 FINAL + SECRET LETTER -->
+<!-- PAGE 4 -->
 <div class="page hidden" id="p4">
-  <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-  <div class="big-love">❤️</div>
-  <div class="shrunya">Shrunya</div>
-  <div class="big4" style="font-size:60px">4 YEARS DONE</div>
-  <h1>I Love You<br>Meri Kandhei</h1>
-  <p style="margin-top:15px">4 saal pehle bhi tum meri thi Kandhei,<br>Aaj bhi tum meri ho,<br>Aur hamesha meri hi rahogi.</p>
+<div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
+<div class="big-love">❤️</div><div class="shrunya">Shrunya</div><div class="big4" style="font-size:55px">4 YEARS DONE</div>
+<h1>I Love You<br>Meri Kandhei</h1>
+<p>4 saal pehle bhi tum meri thi Kandhei,<br>Aaj bhi tum meri ho,<br>Aur hamesha meri hi rahogi.</p>
 
-  <!-- UNIQUE FEATURE 3 - SECRET LETTER -->
-  <h2 style="margin-top:25px">💌 Secret Love Letter For Kandhei</h2>
-  <p>Envelope pe click karo Kandhei, Papu ka letter andar hai...</p>
-  <div class="envelope" onclick="openLetter()">💌</div>
-  <div class="letter hidden" id="letterBox">
-    <p><b>Meri Pyaari Kandhei,</b><br><br>
-    4 saal ho gaye tumko jhelte hue, aur sach bolu to ab aadat ho gayi hai tumhari.<br><br>
-    Tumhare bina Papu adhura hai. Tum gussa karo, ladai karo, par please kabhi chhod ke mat jana.<br><br>
-    Mera ek hi sapna hai - Ek din tumko apni dulhan bana ke, sabko bolu "Ye meri Kandhei hai, ye meri Shrunya hai".<br><br>
-    <b>Happy 4 Years Anniversary Meri Jaan ❤️<br>
-    Tumhara Papu / Punya<br>
-    Shruti + Punya = Shrunya Forever</b></p>
-  </div>
+<h2>💌 Secret Love Letter</h2><p>Envelope pe click karo Kandhei...</p><div class="envelope" onclick="openLetter()">💌</div>
+<div class="letter hidden" id="letterBox"><p><b>Meri Pyaari Kandhei,</b><br><br>4 saal ho gaye tumko jhelte hue, aur sach bolu to ab aadat ho gayi hai tumhari.<br><br>Tumhare bina Papu adhura hai. Tum gussa karo, ladai karo, par please kabhi chhod ke mat jana.<br><br>Mera ek hi sapna hai - Ek din tumko apni dulhan bana ke, sabko bolu "Ye meri Kandhei hai, ye meri Shrunya hai".<br><br><b>Happy 4 Years Anniversary Meri Jaan ❤️<br>Tumhara Papu / Punya<br>Shruti + Punya = Shrunya Forever</b></p></div>
 
-  <button class="btn btn2" onclick="show('p2')">Fir Se Dekho Kandhei 🔁</button>
-  <p class="footer">Made With ❤️ Only For My Kandhei (Shruti)<br>From - Papu / Punya | 4 Years Of Shrunya</p>
+<!-- FINAL FEATURES -->
+<div class="box"><h2>🎁 Final Surprise - Will You Stay Forever?</h2><p id="foreverText">Kandhei, kya tum Papu ke saath hamesha rahogi?</p><button class="btn" onclick="yesForever()">YES ❤️ Hamesha</button><button class="btn-small" id="noBtn" onclick="noForever()">No 😢</button></div>
+
+<div class="box"><h2>⏰ Next Anniversary Countdown</h2><p id="countdown">5th Anniversary aane me abhi bahut time hai, par pyaar roz badhega ❤️</p><button class="btn-small" onclick="showCountdown()">Countdown Dekho ⏰</button></div>
+
+<button class="btn btn2" onclick="show('p2')">Fir Se Dekho Kandhei 🔁</button>
+<p class="footer">Made With ❤️ Only For My Kandhei (Shruti)<br>From - Papu / Punya | 4 Years Of Shrunya | 100+ Features</p>
 </div>
 
 <script>
-const song = document.getElementById('song');
-song.load(); song.volume = 1.0;
-function show(id){
-  document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));
-  document.getElementById(id).classList.remove('hidden');
-  window.scrollTo(0,0);
-}
-function openSurprise(){ song.play().catch(()=>{}); show('p2'); startHearts(); }
-function startHearts(){
-  const box=document.getElementById('hearts');
-  setInterval(()=>{
-    const s=document.createElement('span');
-    s.innerHTML=['❤️','💖','💕','💗','Shrunya ❤️','4 Years ❤️'][Math.floor(Math.random()*6)];
-    s.style.left=Math.random()*100+'vw';
-    s.style.fontSize=(16+Math.random()*20)+'px';
-    box.appendChild(s);
-    setTimeout(()=>s.remove(),5000);
-  },400);
-}
-function showYear(n,btn){
-  document.querySelectorAll('.year-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  const msgs={
-    1:"<b>Year 1 ❤️</b><br>Kandhei, jab hum pehli baar mile the, tab nahi pata tha ki tum meri zindagi ban jaogi. Wo shuruaat sabse khubsurat thi.",
-    2:"<b>Year 2 ✨</b><br>Kandhei, dusre saal me hum aur paas aa gaye. Ladai bhi hui, par har ladai ke baad pyaar aur badh gaya.",
-    3:"<b>Year 3 🥰</b><br>Kandhei, teesre saal me samajh aa gaya ki tumhare bina Papu kuch nahi hai. Tum meri har khushi ki wajah ban gayi.",
-    4:"<b>Year 4 💍</b><br>Kandhei, 4 saal pure ho gaye! Ab to bas ek hi sapna hai - Tumko hamesha ke liye apna bana lu. Shrunya Forever!"
-  };
-  document.getElementById('yearMsg').innerHTML=msgs[n];
-}
-function checkLove(){
-  document.getElementById('meterFill').style.width='100%';
-  document.getElementById('meterText').innerHTML='100% - Shrunya Love ❤️ Papu loves Kandhei Infinity Times!';
-}
-function openLetter(){
-  document.getElementById('letterBox').classList.remove('hidden');
-  window.scrollTo(0,document.body.scrollHeight);
-}
+const song=document.getElementById('song'); song.load(); song.volume=1.0;
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo(0,0);}
+function openSurprise(){song.play().catch(()=>{});show('p2');startHearts();}
+function startHearts(){const box=document.getElementById('hearts');setInterval(()=>{const s=document.createElement('span');s.innerHTML=['❤️','💖','💕','💗','Shrunya ❤️','4 Years ❤️'][Math.floor(Math.random()*6)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(16+Math.random()*20)+'px';box.appendChild(s);setTimeout(()=>s.remove(),5000);},400);}
+function showYear(n,btn){document.querySelectorAll('.year-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const m={1:"<b>Year 1 ❤️</b><br>Kandhei, jab hum pehli baar mile the, tab nahi pata tha ki tum meri zindagi ban jaogi.",2:"<b>Year 2 ✨</b><br>Kandhei, dusre saal me hum aur paas aa gaye. Ladai bhi hui, par pyaar aur badh gaya.",3:"<b>Year 3 🥰</b><br>Kandhei, teesre saal me samajh aa gaya ki tumhare bina Papu kuch nahi hai.",4:"<b>Year 4 💍</b><br>Kandhei, 4 saal pure ho gaye! Ab to bas ek hi sapna hai - Tumko hamesha ke liye apna bana lu. Shrunya Forever!"};document.getElementById('yearMsg').innerHTML=m[n];}
+
+// 100 REASONS
+const reasons=["Tumhari smile sabse pyaari hai","Tumhari awaaz sunke dil ko sukoon milta hai","Tum gussa me bhi cute lagti ho","Tum meri har baat samajhti ho","Tumhare bina din adhura lagta hai","Tum meri best friend ho","Tumhare haath me mera haath perfect lagta hai","Tum jab hasti ho to duniya ruk jati hai","Tum meri har galti maaf kar deti ho","Tum mere liye sabse special ho","Tumhari har photo meri favourite hai","Tum jab Papu bolti ho to dil dhadakta hai","Tum meri himmat ho","Tum meri khushi ki wajah ho","Tumhare saath har pal yaadgar hai","Tum itni pyaari ho ki shabdo me bayan nahi ho sakta","Tum meri Kandhei ho, meri jaan ho","Tumhare bina Papu kuch nahi","Tum meri dua ka jawab ho","Tum meri zindagi ki sabse badi khushi ho"];
+let rIndex=0;
+function nextReason(){rIndex=(rIndex+1)%100;let t=reasons[rIndex%reasons.length];if(rIndex>=reasons.length) t="Aur "+(rIndex+1)+"wa reason - Kyuki tum Kandhei ho, bas isliye ❤️";document.getElementById('reasonText').innerText="Reason #"+(rIndex+1)+" - "+t;document.getElementById('reasonCount').innerText=(rIndex+1)+" / 100";}
+function randomReason(){rIndex=Math.floor(Math.random()*100);nextReason();}
+
+const promises=["Main tumko kabhi akela nahi chhodunga Kandhei","Har saal anniversary pe aise hi surprise dunga","Tum gussa hogi to bhi main manata rahunga","Tumhari har khushi meri zimmedari hogi","Shrunya ko kabhi tootne nahi dunga","Tumhare liye hamesha Papu hi rahunga","Tumhare sapne mere sapne honge","Chahe duniya kuch bole, main tumhara haath nahi chhodunga"];
+let pIndex=0;function nextPromise(){document.getElementById('promiseText').innerText="🤞 Waada #"+(pIndex+1)+" - "+promises[pIndex%promises.length];pIndex++;}
+
+let hugCount=0;function sendHug(){hugCount++;document.getElementById('hugText').innerText="🤗❤️";document.getElementById('hugMsg').innerText="Papu ne tumko "+hugCount+" baar hug bheja! Aur bhejta rahega...";}
+function sendKiss(){document.getElementById('hugText').innerText="😘❤️";document.getElementById('hugMsg').innerText="Papu ki taraf se 1000 kisses for my Kandhei 😘";}
+function sendLove(){document.getElementById('hugText').innerText="❤️♾️";document.getElementById('hugMsg').innerText="Infinite Love Sent! Shruti + Punya = Shrunya Forever ❤️";}
+
+function checkLove(){document.getElementById('meterFill').style.width='100%';document.getElementById('meterText').innerHTML='100% - Shrunya Love ❤️ Papu loves Kandhei Infinity Times!';}
+
+let qStep=0;function quizAns(correct){let res=document.getElementById('quizResult');if(correct){res.innerHTML="Sahi Jawaab Kandhei! Tum to Papu ko bahut achhe se jaanti ho ❤️";}else{res.innerHTML="Galat! Papu to tumko Kandhei bolta hai na 😅 Fir se try karo!";}}
+
+function checkName(){let n=document.getElementById('nameInput').value||"Kandhei";document.getElementById('nameResult').innerHTML="<b>"+n+" + Papu = "+n+"Papu Forever ❤️</b><br>Shruti + Punya = Shrunya jaisa hi pyaara!";}
+
+const wishes=["Kandhei, tum meri duniya ho ❤️","4 saal ho gaye, ab 40 saal aur chahiye","Tumhari smile meri dawai hai","Papu ka har din tumse shuru, tum pe khatam","Shrunya kabhi alag nahi hoga","Tum meri sabse badi khushi ho","Kandhei, tum hamesha meri rahogi","I Love You Meri Kandhei, aaj bhi, kal bhi, hamesha"];
+let wIndex=0;function nextWish(){wIndex=(wIndex+1)%wishes.length;document.getElementById('wishText').innerText=wishes[wIndex];}
+
+function openLetter(){document.getElementById('letterBox').classList.remove('hidden');window.scrollTo(0,document.body.scrollHeight);}
+function yesForever(){document.getElementById('foreverText').innerHTML="Yayyy! Kandhei ne YES bol diya ❤️❤️❤️<br>Shrunya Forever Locked! 💍<br>Shruti + Punya = Shrunya";startHearts();}
+function noForever(){let b=document.getElementById('noBtn');b.innerText="Arey No mat dabao, YES dabao na Kandhei 😭";b.style.transform="scale(0.8)";}
+function showCountdown(){document.getElementById('countdown').innerText="5th Anniversary tak: 365 din, par Papu ka pyaar har din 1% badhega. 4 Years Done, Forever To Go ❤️";}
 </script>
 </body>
 </html>
