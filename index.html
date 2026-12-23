@@ -3,69 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHRUNYA — For Gunu | Shruti + Punya</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>SHRUNYA ✨ For Gunu | 10 Dec 2022 - Forever</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--ink:#141114;--muted:#6d656a;--line:#eee3e8;--rose:#c2185b;--gold:#b8964a;--bg:#fdfaf8}
-body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overflow-x:hidden}
-.serif{font-family:'Cormorant Garamond',serif}
-.topbar{background:#141114;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;font-size:11px;letter-spacing:2.5px;position:sticky;top:0;z-index:20}
-.topbar b{color:#ff8fab;font-weight:600}
-.progress{height:3px;background:#f0e3e8;position:sticky;top:40px;z-index:20}
-.progress i{display:block;height:100%;width:0;background:var(--rose);transition:width .4s}
-.wrap{max-width:620px;margin:0 auto;padding:0 20px}
-section{min-height:100vh;display:none;flex-direction:column;justify-content:center;padding:48px 0}
+:root{--rose:#e91e63;--gold:#d4af37;--ink:#171017}
+body{background:radial-gradient(1000px 600px at 20% 0%, #ffe0ec 0%, transparent 60%),radial-gradient(800px 500px at 90% 20%, #e0f0ff 0%, transparent 60%),linear-gradient(180deg,#fff8fb,#fff,#fff5f8);color:var(--ink);font-family:'Inter',sans-serif;overflow-x:hidden}
+.topbar{backdrop-filter:blur(20px);background:rgba(255,255,255,.75);border-bottom:1px solid rgba(0,0,0,.06);display:flex;justify-content:space-between;padding:13px 20px;font-size:11px;letter-spacing:2.5px;position:sticky;top:0;z-index:30;font-weight:700}
+.topbar b{color:var(--rose)}
+.glass{background:rgba(255,255,255,.65);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 50px rgba(233,30,99,.12), inset 0 1px 0 rgba(255,255,255,.9);border-radius:28px}
+.shine{position:relative;overflow:hidden}
+.shine:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
+@keyframes shine{0%{left:-80%}60%,100%{left:130%}}
+.progress{height:3px;background:rgba(0,0,0,.06);position:sticky;top:42px;z-index:30}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .4s}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px}
+section{min-height:100vh;display:none;flex-direction:column;justify-content:center;padding:44px 0}
 section.active{display:flex}
 .center{text-align:center}
-.kicker{font-size:11px;letter-spacing:3.5px;color:var(--gold);font-weight:700;text-transform:uppercase}
+.kicker{font-size:11px;letter-spacing:4px;color:var(--gold);font-weight:800}
 h1{font-family:'Cormorant Garamond',serif;font-size:56px;line-height:.95;font-weight:700;margin:14px 0 10px}
 h2{font-family:'Cormorant Garamond',serif;font-size:38px;line-height:1.05;margin:12px 0 10px}
-p{font-size:15.5px;line-height:1.85;color:var(--muted)}
+p{font-size:15.5px;line-height:1.85;color:#5a4f55}
 p b{color:var(--ink)}
-.equation{margin:18px auto 0;border:1px solid var(--line);background:#fff;padding:12px 20px;border-radius:100px;font-size:13.5px;font-weight:600;width:fit-content;box-shadow:0 8px 25px rgba(0,0,0,.04)}
+.gunu{font-family:'Cormorant Garamond',serif;font-size:98px;line-height:.9;background:linear-gradient(135deg,#e91e63,#ff9800,#e91e63);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-weight:700;filter:drop-shadow(0 10px 20px rgba(233,30,99,.25))}
+.equation{margin:18px auto 0;background:rgba(255,255,255,.8);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);padding:12px 20px;border-radius:100px;font-size:13.5px;font-weight:700;width:fit-content;box-shadow:0 10px 30px rgba(0,0,0,.06)}
 .equation span{color:var(--rose)}
-.gunu{font-family:'Cormorant Garamond',serif;font-size:92px;line-height:.9;color:var(--rose);font-weight:700}
-.btn{background:#141114;color:#fff;border:none;padding:16px 30px;border-radius:100px;font-size:15px;font-weight:600;cursor:pointer;margin-top:26px;letter-spacing:.3px}
-.btn-rose{background:var(--rose);box-shadow:0 12px 28px rgba(194,24,91,.25)}
-.btn-ghost{background:#fff;color:#141114;border:1px solid var(--line)}
-.btn-small{background:#fff;border:1px solid var(--line);padding:11px 18px;border-radius:100px;font-weight:600;cursor:pointer;margin:6px;font-size:14px}
+.btn{background:#111;color:#fff;border:none;padding:16px 30px;border-radius:100px;font-size:15px;font-weight:700;cursor:pointer;margin-top:26px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.btn-rose{background:linear-gradient(135deg,#e91e63,#ff6a00);box-shadow:0 12px 30px rgba(233,30,99,.35)}
+.btn-ghost{background:rgba(255,255,255,.8);color:#111;border:1px solid rgba(0,0,0,.08)}
+.btn-small{background:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.08);padding:11px 18px;border-radius:100px;font-weight:700;cursor:pointer;margin:6px;font-size:14px}
 .divider{width:48px;height:1px;background:var(--gold);margin:22px auto}
-.card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;margin:20px 0;box-shadow:0 14px 40px rgba(0,0,0,.05)}
+.card{background:rgba(255,255,255,.75);backdrop-filter:blur(15px);border:1px solid rgba(255,255,255,.9);border-radius:26px;overflow:hidden;margin:20px 0;box-shadow:0 18px 45px rgba(0,0,0,.08)}
 .card img{width:100%;height:420px;object-fit:cover;display:block}
 .card-in{padding:20px 22px 22px;text-align:left}
-.card-in h3{font-family:'Cormorant Garamond',serif;font-size:24px;margin-bottom:4px}
-.card-in p{font-size:14.5px;line-height:1.6}
-.num{font-family:'Cormorant Garamond',serif;font-size:70px;color:#f0e3e8;line-height:1;font-weight:700}
-.timeline{border-left:1px solid var(--line);margin:28px 0 0 12px;padding-left:24px;text-align:left}
-.timeline-item{position:relative;padding-bottom:30px}
-.timeline-item:last-child{padding-bottom:0}
-.timeline-item:before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;background:var(--rose);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
-.timeline-item h3{font-family:'Cormorant Garamond',serif;font-size:24px}
-.timeline-item span{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700}
-.count-wrap{background:#141114;color:#fff;border-radius:24px;padding:26px 20px;margin:22px 0}
-.count-wrap small{letter-spacing:3px;font-size:10px;opacity:.6}
-.count-grid{display:flex;gap:10px;justify-content:center;margin-top:16px}
-.cd{background:#221c20;border:1px solid #332a2e;border-radius:16px;padding:14px 8px;flex:1}
-.cd b{font-size:28px;display:block;font-weight:700}
+.card-in h3{font-family:'Cormorant Garamond',serif;font-size:24px}
+.timeline{border-left:2px solid #f0dbe4;margin:28px 0 0 12px;padding-left:24px;text-align:left}
+.timeline-item{position:relative;padding-bottom:32px}
+.timeline-item:before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;background:linear-gradient(135deg,#e91e63,#ff9800);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #f0dbe4}
+.timeline-item h3{font-family:'Cormorant Garamond',serif;font-size:26px}
+.timeline-item span{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:800}
+.date-badge{display:inline-block;background:#111;color:#fff;padding:5px 12px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:1px;margin-bottom:6px}
+.live-box{background:linear-gradient(135deg,#141114,#2a1420);color:#fff;border-radius:28px;padding:26px 20px;margin:22px 0;box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.live-box:after{content:"";position:absolute;top:-50%;right:-30%;width:250px;height:250px;background:radial-gradient(circle,rgba(233,30,99,.5),transparent 70%)}
+.live-box small{letter-spacing:3px;font-size:10px;opacity:.6;position:relative;z-index:2}
+.count-grid{display:flex;gap:10px;justify-content:center;margin-top:16px;position:relative;z-index:2}
+.cd{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:16px 8px;flex:1}
+.cd b{font-size:30px;display:block}
 .cd span{font-size:10px;letter-spacing:1.5px;color:#ff8fab}
-.live{width:7px;height:7px;background:#22c55e;border-radius:50%;display:inline-block;margin-right:6px}
-.meter{height:10px;background:#f0e3e8;border-radius:100px;overflow:hidden;margin:14px 0}
-.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),#ff9800);transition:width .3s}
-.letter{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;text-align:left;line-height:1.9;box-shadow:0 14px 40px rgba(0,0,0,.04)}
-.letter p{color:#333}
-.step{font-size:11px;letter-spacing:3px;color:#aaa;font-weight:700}
+.live-dot{width:7px;height:7px;background:#22c55e;border-radius:50%;display:inline-block;margin-right:6px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.letter{background:rgba(255,255,255,.75);backdrop-filter:blur(15px);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:28px;text-align:left;line-height:1.9;box-shadow:0 18px 45px rgba(0,0,0,.06)}
+.step{font-size:11px;letter-spacing:3px;color:#aaa;font-weight:800}
 .footer{font-size:12px;color:#999;line-height:1.7;margin-top:30px}
-input{width:100%;max-width:360px;padding:14px 18px;border-radius:100px;border:1px solid var(--line);font-size:15px;text-align:center;outline:none;background:#fff;margin-top:12px}
+input{width:100%;max-width:360px;padding:14px 18px;border-radius:100px;border:1px solid rgba(0,0,0,.08);font-size:15px;text-align:center;outline:none;background:rgba(255,255,255,.9);margin-top:12px}
 .nav{display:flex;gap:10px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.chip{display:inline-block;background:rgba(233,30,99,.1);color:#c2185b;padding:6px 12px;border-radius:100px;font-size:11px;font-weight:800;letter-spacing:1px;margin:3px}
 </style>
 </head>
 <body>
-
-<div class="topbar"><span>SHRUNYA — EST. 2022</span><span><b>● LIVE</b> FOR GUNU</span></div>
+<div class="topbar"><span>SHRUNYA ✨ EST. 24 DEC 2022</span><span><b>● LIVE</b> FOR GUNU</span></div>
 <div class="progress"><i id="progressBar"></i></div>
 <audio id="song" preload="auto" loop playsinline><source src="shruti.mp3_1.mp3" type="audio/mpeg"></audio>
-
 <div class="wrap">
 
 <!-- 01 COVER -->
@@ -74,36 +73,38 @@ input{width:100%;max-width:360px;padding:14px 18px;border-radius:100px;border:1p
 <div class="gunu">Gunu</div>
 <h1>Happy 4 Years<br>Love Anniversary</h1>
 <div class="divider"></div>
-<p>For my <b>Kandhei, my Shruti, my Gunu</b> —<br>From your <b>Papu / Punya</b><br><br>4 saal, 48 mahine, 1460 din.<br>Aur har din, tumse pyaar aur badhta gaya.</p>
+<p>For my <b>Kandhei, my Shruti, my Gunu</b> —<br>From your <b>Papu / Punya</b><br><br><b>10 Dec 2022</b> — Pehli Mulaqat<br><b>18 Dec 2022</b> — Proposal<br><b>24 Dec 2022</b> — Gunu Ne YES Bola ❤️</p>
 <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-<button class="btn btn-rose" onclick="go(2)">Open For Gunu →</button>
-<p class="footer">Sound ON rakho Gunu 🔊 • Premium Edition For You Only</p>
+<div style="margin-top:18px"><span class="chip">✨ GLOSS PREMIUM</span><span class="chip">⏰ LIVE TIMER</span><span class="chip">🤖 SMART AI</span></div>
+<button class="btn btn-rose shine" onclick="go(2)">Open For Gunu →</button>
+<p class="footer">Sound ON rakho Gunu 🔊 • Gloss Premium Edition For You Only</p>
 </section>
 
 <!-- 02 LETTER -->
 <section id="s2">
 <p class="step">STEP 01 / 06 — LETTER</p>
 <h2>A Letter For<br>My Gunu</h2>
-<div class="letter">
+<div class="letter shine">
 <p><b>Meri Pyaari Gunu,</b><br><br>
-Tumko pata hai, log kehte hai pyaar kam ho jata hai time ke saath. Par Shrunya ke saath to ulta hua hai.<br><br>
-Pehle saal me jo pyaar tha, wo ab 100 guna zyada ho gaya hai. Tum meri girlfriend nahi, meri aadat, meri zaroorat, meri duniya ho.<br><br>
-Jab tum hasti ho na Gunu, to lagta hai sab tension khatam ho gaya. Aur jab tum gussa hoti ho, tab bhi tum sabse cute lagti ho.<br><br>
+<b>10 Dec 2022</b> ko jab pehli baar tumse mila tha, tab nahi pata tha ki tum meri zindagi ban jaogi.<br><br>
+<b>18 Dec 2022</b> ko jab maine propose kiya, to dil bahut tez dhadak raha tha.<br><br>
+Aur <b>24 Dec 2022</b> ko jab tumne YES bola, us din se Shrunya shuru hua. Us din se aaj tak, har din tumse pyaar aur badhta gaya.<br><br>
+Tum meri girlfriend nahi, meri aadat, meri zaroorat, meri duniya ho.<br><br>
 <b>Happy 4 Years Love Anniversary Meri Gunu ❤️<br>Shruti + Punya = Shrunya Forever</b></p>
 </div>
-<div class="nav"><button class="btn-ghost btn-small" onclick="go(1)">← Back</button><button class="btn" onclick="go(3)">Next: 4 Years Journey →</button></div>
+<div class="nav"><button class="btn-ghost btn-small" onclick="go(1)">← Back</button><button class="btn" onclick="go(3)">Next: Our Story →</button></div>
 </section>
 
-<!-- 03 TIMELINE -->
+<!-- 03 TIMELINE WITH REAL DATES -->
 <section id="s3">
-<p class="step">STEP 02 / 06 — JOURNEY</p>
-<h2>4 Years Of<br>Shrunya</h2>
-<p>Ek ke baad ek, humari kahani. Saaf sequence me.</p>
+<p class="step">STEP 02 / 06 — OUR REAL STORY</p>
+<h2>Humari Kahani<br>Real Dates Ke Saath</h2>
+<p>Ye dates kabhi nahi bhulunga Papu, kyuki yahi se Shrunya shuru hua.</p>
 <div class="timeline">
-<div class="timeline-item"><span>YEAR 01</span><h3>Shrunya Ki Shuruaat</h3><p>Gunu, jab sab kuch naya tha, par feeling sabse sacchi thi. Tab nahi pata tha ki tum meri zindagi ban jaogi.</p></div>
-<div class="timeline-item"><span>YEAR 02</span><h3>Aur Paas Aa Gaye</h3><p>Dheere dheere tum meri aadat nahi, meri zaroorat ban gayi Gunu. Ladai bhi hui, par pyaar aur badh gaya.</p></div>
-<div class="timeline-item"><span>YEAR 03</span><h3>Pyaar Aur Gehra</h3><p>Teesre saal me samajh aa gaya ki tumhare bina Papu kuch nahi hai. Tum meri har khushi ki wajah ban gayi.</p></div>
-<div class="timeline-item"><span>YEAR 04</span><h3>Ab To Forever</h3><p>4 saal pure ho gaye Gunu. Ab to aage ke 40 saal bhi tumhare saath hi chahiye. Shrunya Forever.</p></div>
+<div class="timeline-item"><div class="date-badge">10 DECEMBER 2022</div><br><span>MEETING DAY 💌</span><h3>Pehli Mulaqat</h3><p>Gunu, jab pehli baar tumse mila tha, tab nahi pata tha ki tum meri zindagi ban jaogi. Wo din aaj bhi yaad hai, sab kuch naya tha, par feeling sabse sacchi thi.</p></div>
+<div class="timeline-item"><div class="date-badge">18 DECEMBER 2022</div><br><span>PROPOSAL DAY 💖</span><h3>Papu Ne Propose Kiya</h3><p>8 din baad, Papu se raha nahi gaya. Dil me jo tha, bol diya. Us din dil bahut tez dhadak raha tha, kyuki dar tha ki Gunu kya bolegi.</p></div>
+<div class="timeline-item"><div class="date-badge">24 DECEMBER 2022</div><br><span>LOVE ACCEPT DAY ❤️</span><h3>Gunu Ne YES Bola</h3><p>Aur fir 24 Dec ko tumne YES bol diya! Usi din se Shrunya shuru hua. Wo din meri zindagi ka sabse khush din tha. 24 Dec 2022 — Shrunya ka Birthday.</p></div>
+<div class="timeline-item"><div class="date-badge">24 DECEMBER 2026</div><br><span>4 YEARS COMPLETED 🎉</span><h3>Ab To Forever</h3><p>4 saal pure ho gaye Gunu. 10 Dec se 24 Dec tak ka safar, aur fir 4 saal ka pyaar. Ab to aage ke 40 saal bhi tumhare saath hi chahiye. Shrunya Forever.</p></div>
 </div>
 <div class="nav"><button class="btn-ghost btn-small" onclick="go(2)">← Back</button><button class="btn" onclick="go(4)">Next: Gunu Ki Photos →</button></div>
 </section>
@@ -112,50 +113,55 @@ Jab tum hasti ho na Gunu, to lagta hai sab tension khatam ho gaya. Aur jab tum g
 <section id="s4">
 <p class="step">STEP 03 / 06 — GALLERY</p>
 <h2>Gunu Ki<br>Yaadein</h2>
-<p>Har photo me sirf meri Gunu hai. Photo pe click karo to dil aayega.</p>
-<div class="card" onclick="heartBurst()"><img src="shruti 1.jpg"><div class="card-in"><h3>01 — Shuruaat</h3><p>Gunu, jab sab kuch naya tha.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti2.jpg"><div class="card-in"><h3>02 — Tumhari Smile</h3><p>Ye smile dekh ke hi Papu ka din ban jata hai.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 3.jpg"><div class="card-in"><h3>03 — Aur Paas</h3><p>Tum meri aadat nahi, meri zaroorat ban gayi Gunu.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 4.jpg"><div class="card-in"><h3>04 — Best Moments</h3><p>Gunu, tumhare saath har pal yaadgar hai.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 5.jpg"><div class="card-in"><h3>05 — Gehra Pyaar</h3><p>Ladai bhi hui Gunu, par Shrunya ka pyaar kabhi kam nahi hua.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 6.jpg"><div class="card-in"><h3>06 — Meri Duniya</h3><p>Meri duniya me sabse khubsurat chehra tumhara hai.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 7.jpg"><div class="card-in"><h3>07 — Forever</h3><p>4 saal ho gaye Gunu, ab to 40 saal aur chahiye.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 8.jpg"><div class="card-in"><h3>08 — Cutest Gunu</h3><p>Gunu, tum gussa me bhi itni cute lagti ho.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 9.jpg"><div class="card-in"><h3>09 — Meri Jaan</h3><p>Tum sirf meri Gunu nahi, meri best friend bhi ho.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 10.jpg"><div class="card-in"><h3>10 — Yaadein</h3><p>Ye photos dekh ke purane din yaad aa gaye na Gunu?</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="Shruti 11.jpg"><div class="card-in"><h3>11 — Always You</h3><p>Duniya me kitni bhi ladkiya ho Gunu, Papu ki nazar sirf tum pe rukti hai.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="Shruti 12.jpg"><div class="card-in"><h3>12 — Forever Wala Pyaar</h3><p>Ek din isi haath me ring pehnani hai mujhe, Gunu.</p></div></div>
-<div class="card" onclick="heartBurst()"><img src="shruti 13.jpg"><div class="card-in"><h3>13 — Happy Anniversary Gunu</h3><p>4 saal ke liye thank you Gunu, aur aane wale saalo ke liye I Love You.</p></div></div>
-<div class="nav"><button class="btn-ghost btn-small" onclick="go(3)">← Back</button><button class="btn" onclick="go(5)">Next: Live Countdown →</button></div>
+<p>Har photo me sirf meri Gunu hai.</p>
+<div class="card"><img src="shruti 1.jpg"><div class="card-in"><h3>01 — Shuruaat</h3><p>Gunu, jab sab kuch naya tha. 10 Dec 2022 wali feeling.</p></div></div>
+<div class="card"><img src="shruti2.jpg"><div class="card-in"><h3>02 — Tumhari Smile</h3><p>Ye smile dekh ke hi Papu ka din ban jata hai.</p></div></div>
+<div class="card"><img src="shruti 3.jpg"><div class="card-in"><h3>03 — Aur Paas</h3><p>Tum meri aadat nahi, meri zaroorat ban gayi Gunu.</p></div></div>
+<div class="card"><img src="shruti 4.jpg"><div class="card-in"><h3>04 — Best Moments</h3><p>Gunu, tumhare saath har pal yaadgar hai.</p></div></div>
+<div class="card"><img src="shruti 5.jpg"><div class="card-in"><h3>05 — Gehra Pyaar</h3><p>Ladai bhi hui Gunu, par Shrunya ka pyaar kabhi kam nahi hua.</p></div></div>
+<div class="card"><img src="shruti 6.jpg"><div class="card-in"><h3>06 — Meri Duniya</h3><p>Meri duniya me sabse khubsurat chehra tumhara hai.</p></div></div>
+<div class="card"><img src="shruti 7.jpg"><div class="card-in"><h3>07 — Forever</h3><p>4 saal ho gaye Gunu, ab to 40 saal aur chahiye.</p></div></div>
+<div class="card"><img src="shruti 8.jpg"><div class="card-in"><h3>08 — Cutest Gunu</h3><p>Gunu, tum gussa me bhi itni cute lagti ho.</p></div></div>
+<div class="card"><img src="shruti 9.jpg"><div class="card-in"><h3>09 — Meri Jaan</h3><p>Tum sirf meri Gunu nahi, meri best friend bhi ho.</p></div></div>
+<div class="card"><img src="shruti 10.jpg"><div class="card-in"><h3>10 — Yaadein</h3><p>Ye photos dekh ke purane din yaad aa gaye na Gunu?</p></div></div>
+<div class="card"><img src="Shruti 11.jpg"><div class="card-in"><h3>11 — Always You</h3><p>Duniya me kitni bhi ladkiya ho Gunu, Papu ki nazar sirf tum pe rukti hai.</p></div></div>
+<div class="card"><img src="Shruti 12.jpg"><div class="card-in"><h3>12 — Forever Wala Pyaar</h3><p>Ek din isi haath me ring pehnani hai mujhe, Gunu.</p></div></div>
+<div class="card"><img src="shruti 13.jpg"><div class="card-in"><h3>13 — Happy Anniversary Gunu</h3><p>4 saal ke liye thank you Gunu, aur aane wale saalo ke liye I Love You.</p></div></div>
+<div class="nav"><button class="btn-ghost btn-small" onclick="go(3)">← Back</button><button class="btn" onclick="go(5)">Next: Live Love Meter →</button></div>
 </section>
 
-<!-- 05 LIVE + INTERACTIVE -->
+<!-- 05 LIVE ELAPSED + AI -->
 <section id="s5">
-<p class="step">STEP 04 / 06 — LIVE</p>
-<h2>Live Countdown<br>& Live Love</h2>
-<p>Ye dono live chal rahe hai, Gunu ke liye.</p>
-<div class="count-wrap">
-<small><span class="live"></span>LIVE • 5TH ANNIVERSARY • <span id="liveClock">00:00:00</span></small>
-<div class="count-grid"><div class="cd"><b id="cdD">00</b><span>DAYS</span></div><div class="cd"><b id="cdH">00</b><span>HOURS</span></div><div class="cd"><b id="cdM">00</b><span>MINUTES</span></div><div class="cd"><b id="cdS">00</b><span>SECONDS</span></div></div>
-<p style="color:#ccc;font-size:12px;margin-top:12px">Next Milestone: 5 Years Of Shrunya • 23 Dec 2027</p>
+<p class="step">STEP 04 / 06 — LIVE LOVE METER</p>
+<h2>Humare Pyaar Ko<br>Kitne Din Hue?</h2>
+<p>Ye meter <b>24 Dec 2022 — Love Accept Day</b> se live chal raha hai, Gunu. Har second badhega.</p>
+<div class="live-box shine">
+<small><span class="live-dot"></span>LIVE • SINCE 24 DEC 2022 • LOVE ACCEPT DAY • SHRUNYA LOVE TIMER</small>
+<div class="count-grid"><div class="cd"><b id="elD">00</b><span>DAYS</span></div><div class="cd"><b id="elH">00</b><span>HOURS</span></div><div class="cd"><b id="elM">00</b><span>MINUTES</span></div><div class="cd"><b id="elS">00</b><span>SECONDS</span></div></div>
+<p style="color:#ccc;font-size:13px;margin-top:14px" id="elFull">Calculating Shrunya Love Time...</p>
+<p style="color:#ff8fab;font-size:12px;margin-top:8px;font-weight:700">❤️ LOVE LEVEL: 100% + INFINITY — Kabhi Kam Nahi Hoga</p>
+<p style="color:#ccc;font-size:11px;margin-top:6px">Meeting: 10 Dec 2022 • Proposal: 18 Dec 2022 • Accept: 24 Dec 2022</p>
 </div>
-<div style="background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px">
-<p style="font-weight:700;color:#141114">💖 Live Love Meter — Shrunya</p>
-<div class="meter"><i id="meterFill"></i></div>
-<p id="meterText" style="font-weight:700;color:#c2185b">0% — Loading Love...</p>
-<button class="btn-small" onclick="startMeter()">Start Live Meter ❤️</button>
-</div>
-<div style="background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:16px">
-<p style="font-weight:700;color:#141114">🌟 100000 Reasons For Gunu</p>
+<div class="glass" style="padding:22px">
+<p style="font-weight:800;color:#111">🌟 100000 Reasons For Gunu</p>
 <p id="genText" style="font-size:17px;font-weight:600;color:#c2185b;margin:10px 0">Reason #1 — Tumhari smile sabse pyaari hai Gunu 😍</p>
 <p id="genCount" style="font-size:12px">1 / 100000</p>
 <button class="btn-small" onclick="genReason()">New Reason 💖</button><button class="btn-small" onclick="genWish()">New Wish 🌸</button><button class="btn-small" onclick="genCompliment()">New Compliment 😍</button>
 </div>
-<div style="background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;margin-top:16px">
-<p style="font-weight:700;color:#141114">🤖 Shrunya AI — Papu Se Baat Karo</p>
-<input id="aiInput" placeholder="Jaise: Papu, tum mujhse pyaar karte ho?">
+<div class="glass" style="padding:22px;margin-top:16px">
+<p style="font-weight:800;color:#111">🤖 SHRUNYA AI — Smart Papu</p>
+<p style="font-size:13px">Gunu kuch bhi pucho, har question ka alag jawab milega.</p>
+<input id="aiInput" placeholder="Gunu, yahan likho... jaise: Papu khana khaya?">
 <br><button class="btn-small" onclick="askAI()">Ask Papu 💬</button>
-<p id="aiAnswer" style="font-weight:600;color:#c2185b;margin-top:10px"></p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;margin-top:10px">
+<button class="btn-small" onclick="quickAI('gussa ho?')">😡 Gussa ho?</button>
+<button class="btn-small" onclick="quickAI('miss kar rahe ho?')">💖 Miss kar rahe ho?</button>
+<button class="btn-small" onclick="quickAI('khana khaya?')">🍽️ Khana khaya?</button>
+<button class="btn-small" onclick="quickAI('shaadi kab karoge?')">💍 Shaadi kab?</button>
+<button class="btn-small" onclick="quickAI('neend nahi aa rahi')">😴 Neend nahi aa rahi</button>
+<button class="btn-small" onclick="quickAI('bore ho raha hai')">🥱 Bore ho raha hai</button>
+</div>
+<p id="aiAnswer" style="font-weight:600;color:#c2185b;margin-top:12px;min-height:40px"></p>
 </div>
 <div class="nav"><button class="btn-ghost btn-small" onclick="go(4)">← Back</button><button class="btn btn-rose" onclick="go(6)">Final Surprise →</button></div>
 </section>
@@ -165,37 +171,33 @@ Jab tum hasti ho na Gunu, to lagta hai sab tension khatam ho gaya. Aur jab tum g
 <p class="kicker">Shruti + Punya = Shrunya</p>
 <div class="gunu" style="font-size:72px">Shrunya</div>
 <h2 style="font-size:42px">I Love You<br>Meri Gunu</h2>
-<p>4 saal pehle bhi tum meri thi Gunu,<br>Aaj bhi tum meri ho,<br>Aur hamesha meri hi rahogi.</p>
+<p>10 Dec 2022 ko mile the,<br>18 Dec ko propose kiya,<br>24 Dec ko tumne YES bola,<br>Aur aaj 4 saal baad bhi tum meri hi ho.</p>
 <div class="equation">Shruti <span>+</span> Punya <span>=</span> Shrunya ❤️</div>
-<div style="background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;margin-top:22px">
-<p style="font-weight:700;color:#141114">Gunu, kya tum Papu ke saath hamesha rahogi?</p>
+<div class="glass" style="padding:24px;margin-top:22px">
+<p style="font-weight:800;color:#111">Gunu, kya tum Papu ke saath hamesha rahogi?</p>
 <p id="foreverText" style="margin-top:8px"></p>
 <button class="btn btn-rose" onclick="yesForever()">YES ❤️ Hamesha</button><br>
 <button class="btn-small" id="noBtn" onclick="noForever()">No 😢</button>
 </div>
 <button class="btn-ghost btn-small" onclick="go(1)" style="margin-top:20px">Fir Se Dekho Gunu 🔁</button>
-<p class="footer">SHRUNYA — Premium Edition<br>Made With ❤️ Only For My Gunu (Shruti / Kandhei)<br>From — Papu / Punya • Shruti + Punya = Shrunya Forever</p>
+<p class="footer">SHRUNYA ✨ Gloss Premium Edition<br>10 Dec 2022 Meeting • 18 Dec 2022 Proposal • 24 Dec 2022 Accept<br>Made With ❤️ Only For My Gunu (Shruti / Kandhei)<br>From — Papu / Punya • Shruti + Punya = Shrunya Forever</p>
 </section>
 
 </div>
-
 <script>
 const song=document.getElementById('song'); song.load();
-let current=1;
-function go(n){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.getElementById('s'+n).classList.add('active');current=n;document.getElementById('progressBar').style.width=(n/6*100)+'%';window.scrollTo(0,0);if(n===2){song.play().catch(()=>{});}}
-function heartBurst(){alert('❤️ Papu ki taraf se Gunu ke liye ek dil!');}
-// LIVE COUNTDOWN
-const target=new Date("Dec 23, 2027 00:00:00").getTime();
-function updateCountdown(){const now=new Date().getTime();let diff=target-now;if(diff<0)diff=0;const d=Math.floor(diff/(1000*60*60*24));const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));const m=Math.floor((diff%(1000*60*60))/(1000*60));const s=Math.floor((diff%(1000*60))/1000);const pad=n=>String(n).padStart(2,'0');document.getElementById('cdD').innerText=d;document.getElementById('cdH').innerText=pad(h);document.getElementById('cdM').innerText=pad(m);document.getElementById('cdS').innerText=pad(s);document.getElementById('liveClock').innerText=new Date().toLocaleTimeString('en-IN');}
-setInterval(updateCountdown,1000);updateCountdown();
-// LIVE METER
-let mv=0,mt=null;function startMeter(){clearInterval(mt);mv=0;mt=setInterval(()=>{mv+=1;if(mv>100){clearInterval(mt);document.getElementById('meterText').innerText="100% — Infinity Love ❤️ Papu loves Gunu Forever!";return;}document.getElementById('meterFill').style.width=mv+'%';document.getElementById('meterText').innerText=mv+"% — Loading Shrunya Love...";},25);}
-// 100K GENERATOR
+function go(n){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));document.getElementById('s'+n).classList.add('active');document.getElementById('progressBar').style.width=(n/6*100)+'%';window.scrollTo(0,0);if(n===2){song.play().catch(()=>{});}}
+// LIVE ELAPSED - FROM 24 DEC 2022 LOVE ACCEPT DAY
+const startDate=new Date("Dec 24, 2022 00:00:00").getTime();
+function updateElapsed(){const now=new Date().getTime();let diff=now-startDate;if(diff<0)diff=0;const d=Math.floor(diff/(1000*60*60*24));const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));const m=Math.floor((diff%(1000*60*60))/(1000*60));const s=Math.floor((diff%(1000*60))/1000);const pad=n=>String(n).padStart(2,'0');document.getElementById('elD').innerText=d.toLocaleString('en-IN');document.getElementById('elH').innerText=pad(h);document.getElementById('elM').innerText=pad(m);document.getElementById('elS').innerText=pad(s);document.getElementById('elFull').innerText="Shrunya ko hue: "+d.toLocaleString('en-IN')+" Days • "+h+" Hours • "+m+" Minutes • "+s+" Seconds — 24 Dec 2022 se lekar aaj tak, har second pyaar badh raha hai ❤️";}
+setInterval(updateElapsed,1000);updateElapsed();
 let genCount=1;const starts=["Gunu, tum","Meri jaan, tum","Meri Kandhei, tum","Shruti, tum"];const middles=["meri duniya ki sabse khubsurat","meri zindagi ki sabse badi khushi","mere dil ka sabse pyaara hissa","meri har dua ka jawab","meri smile ki wajah"];const ends=["ho ❤️","ho, hamesha rahogi 💖","ho, isliye Papu tumse itna pyaar karta hai 🥰","ho, aur Shrunya tumhare bina adhura hai 💍"];const pick=a=>a[Math.floor(Math.random()*a.length)];
 function genReason(){genCount++;let n=Math.floor(Math.random()*100000)+1;document.getElementById('genText').innerText="Reason #"+n+" — "+pick(starts)+" "+pick(middles)+" "+pick(ends);document.getElementById('genCount').innerText=genCount+" / 100000";}
 function genWish(){genCount++;document.getElementById('genText').innerText="Wish #"+(Math.floor(Math.random()*100000)+1)+" — Gunu, bhagwan kare tum hamesha hasti raho, aur Shrunya hamesha saath rahe ❤️";document.getElementById('genCount').innerText=genCount+" / 100000";}
 function genCompliment(){genCount++;const c=["Tum duniya ki sabse cute ladki ho Gunu 😍","Tumhari smile pe Papu fida hai","Tum gussa me bhi sabse pyaari lagti ho","Tumhari aankhe sabse khubsurat hai"];document.getElementById('genText').innerText="Compliment #"+(Math.floor(Math.random()*100000)+1)+" — "+pick(c);document.getElementById('genCount').innerText=genCount+" / 100000";}
-function askAI(){let q=(document.getElementById('aiInput').value||"").toLowerCase();let a="Gunu, tum jo bhi bolo, mera jawab ek hi hai — I Love You, Shrunya Forever ❤️";if(q.includes("pyaar")||q.includes("love"))a="Haan Gunu, Papu tumse duniya se zyada pyaar karta hai, 100000 guna zyada ❤️";else if(q.includes("gussa"))a="Gunu, gussa mat ho na, Papu tumko manane ke liye 100000 baar sorry bolega 😘";else if(q.includes("miss"))a="Papu bhi tumko bahut miss karta hai Gunu, har second, har pal 💖";else if(q.includes("shaadi"))a="Haan Gunu, ek din tumhi meri dulhan banogi, ye Papu ka waada hai 💍";document.getElementById('aiAnswer').innerText=a;}
+function getAIAnswer(q){q=q.toLowerCase();if(q.includes("gussa"))return "Gunu, gussa mat ho na 🥺 Papu tumhare liye 100000 baar sorry bolega. Tum gussa hoti ho to Papu ka dil dukhta hai. Ek hug de do na, sab theek ho jayega 🤗";if(q.includes("miss")||q.includes("yaad"))return "Haan Gunu, Papu tumko bahut miss kar raha hai 💖 Har second tumhari yaad aati hai. Tumhare bina ek minute bhi lamba lagta hai. Jaldi milna hai tumse.";if(q.includes("khana")||q.includes("kha"))return "Gunu, Papu ne khana kha liya, par tumne khaya? Tum khana time pe khaya karo na, Papu ko tension ho jata hai. Jaldi kha lo, fir baat karte hai 🍽️❤️";if(q.includes("shaadi")||q.includes("marry")||q.includes("dulhan"))return "Gunu, shaadi to tumse hi karni hai 💍 Papu ka sapna hai - ek din tumko dulhan bana ke sabko bolu 'Ye meri Gunu hai, meri Shrunya hai'. Thoda wait karo, sab achha hoga.";if(q.includes("neend")||q.includes("nind")||q.includes("sleep"))return "Gunu, neend nahi aa rahi? Aankhe band karo, Papu ko yaad karo, Papu tumhare paas hi hai samjho 😴 Papu tumhare liye lori gayega - 'Gunu meri jaan, so ja aaram se' ❤️";if(q.includes("bore")||q.includes("bor"))return "Gunu bore ho rahi ho? Chalo Papu tumko ek kahani sunata hai - Ek thi Gunu, jo duniya ki sabse cute thi, aur ek tha Papu, jo uspe pagal tha. Aur wo dono hamesha saath rahe 🥰";if(q.includes("pyaar")||q.includes("love")||q.includes("pyar"))return "Gunu, pyaar? Papu tumse 100000 guna zyada pyaar karta hai ❤️ Duniya me koi bhi ladki tumhari jagah nahi le sakti. Tum hi meri pehli aur aakhri pyaar ho.";if(q.includes("kahan")||q.includes("kaha"))return "Gunu, Papu yahi hai, tumhare dil me ❤️ Tum jahan bhi ho, Papu ka dil wahi hai. Tum bas awaaz do, Papu aa jayega.";if(q.includes("sundar")||q.includes("cute")||q.includes("khubsurat"))return "Gunu, tum to duniya ki sabse khubsurat ladki ho 😍 Tumhari ek smile pe Papu sab kuch kurban kar de.";if(q.includes("rona")||q.includes("ro rahi")||q.includes("sad")||q.includes("dukhi"))return "Gunu, ro mat na 🥺 Tum roti ho to Papu ka dil toot jata hai. Papu tumhare saare aansu poch dega. Tum haso na, tumhari hasi hi Papu ki duniya hai.";if(q.includes("kaun"))return "Gunu, main tumhara Papu hun, tumhara Punya, tumhara sab kuch. Aur tum meri Gunu ho, meri Shruti, meri Kandhei, meri Shrunya ❤️";if(q.includes("bye"))return "Gunu, bye mat bolo na, Papu ko achha nahi lagta 🥺 Thodi der aur baat karo na.";if(q.includes("hi")||q.includes("hello")||q.includes("hey"))return "Heyyy Meri Gunu! 😍 Tum aa gayi, Papu ka din ban gaya. Kaisi ho tum? Papu ne tumko bahut miss kiya.";if(q.includes("kya kar"))return "Gunu, Papu bas tumko yaad kar raha tha. Tumhare photos dekh raha tha, aur soch raha tha ki meri Gunu kitni pyaari hai ❤️ Tum kya kar rahi ho?";return "Gunu, tumne '"+q+"' pucha na? Papu ka jawab ye hai - Chahe tum kuch bhi pucho, mera dil ek hi baat bolega: I Love You Meri Gunu, Shruti + Punya = Shrunya Forever ❤️";}
+function askAI(){let v=document.getElementById('aiInput').value||"I love you";document.getElementById('aiAnswer').innerText=getAIAnswer(v);}
+function quickAI(q){document.getElementById('aiInput').value=q;document.getElementById('aiAnswer').innerText=getAIAnswer(q);}
 function yesForever(){document.getElementById('foreverText').innerHTML="Yayyy! Gunu ne YES bol diya ❤️❤️❤️<br>Shrunya Forever Locked! 💍";}
 function noForever(){document.getElementById('noBtn').innerText="Arey No mat dabao, YES dabao na Gunu 😭";}
 </script>
